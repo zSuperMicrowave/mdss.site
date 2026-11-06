@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>microdev</title>
+		<link>http://localhost:1313/</link>
+		<description>Recent content on microdev</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 06 Nov 2026 16:53:13 +0100</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Borsafrigo Simulator 2020</title>
+				<link>http://localhost:1313/projects/borsafrigo/</link>
+				<pubDate>Fri, 06 Nov 2026 16:53:13 +0100</pubDate>
+				<guid>http://localhost:1313/projects/borsafrigo/</guid>
+				<description>Un gioco FPS a ondate.</description>
+			</item>
+			<item>
+				<title>Touhou69</title>
+				<link>http://localhost:1313/projects/touhou69/</link>
+				<pubDate>Fri, 06 Nov 2026 16:53:13 +0100</pubDate>
+				<guid>http://localhost:1313/projects/touhou69/</guid>
+				<description>Gioco 2D costruito da zero in Java senza usare game engine. Parodia del famoso Bullethell &amp;lsquo;Touhou&amp;rsquo;</description>
+			</item>
+			<item>
+				<title>Filosofia del progetto</title>
+				<link>http://localhost:1313/projects/grullshell/overview/</link>
+				<pubDate>Thu, 05 Nov 2026 17:53:13 +0100</pubDate>
+				<guid>http://localhost:1313/projects/grullshell/overview/</guid>
+				<description>Scopri quali sono gli obiettivi del progetto e perché potrebbe interessarti se usi Linux.</description>
+			</item>
+			<item>
+				<title>Grullshell</title>
+				<link>http://localhost:1313/projects/grullshell/grullshell_overview/</link>
+				<pubDate>Thu, 05 Nov 2026 16:53:13 +0100</pubDate>
+				<guid>http://localhost:1313/projects/grullshell/grullshell_overview/</guid>
+				<description>Cos&amp;rsquo;è Grullshell? Come funziona? Quali feature avrà? Scoprilo cliccando su questo post.</description>
+			</item>
+			<item>
+				<title>VecioTruck</title>
+				<link>http://localhost:1313/projects/veciotruck/</link>
+				<pubDate>Thu, 05 Nov 2026 16:53:13 +0100</pubDate>
+				<guid>http://localhost:1313/projects/veciotruck/</guid>
+				<description>Un gioco di guida di camion.</description>
+			</item>
+			<item>
+				<title>Test Post</title>
+				<link>http://localhost:1313/posts/test-post/</link>
+				<pubDate>Mon, 02 Nov 2026 17:53:13 +0100</pubDate>
+				<guid>http://localhost:1313/posts/test-post/</guid>
+				<description>&lt;p&gt;viva la fica&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>MyStory</title>
+				<link>http://localhost:1313/my-story/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/my-story/</guid>
+				<description>&lt;p&gt;d&lt;/p&gt;&#xA;&lt;h2 id=&#34;mi-introduco&#34;&gt;Mi introduco&lt;/h2&gt;&#xA;&lt;p&gt;Sono Massimiliano Dello Spirito Santo, 21 anni.&lt;/p&gt;&#xA;&lt;p&gt;Programmo nel tempo libero da quando facevo le scuole medie.&lt;/p&gt;&#xA;&lt;p&gt;Mi sono diplomato in informatica e telecomunicazioni al Luigi dell&amp;rsquo;Erba di Castellana Grotte (BA) con voto 100/100.&lt;/p&gt;&#xA;&lt;h2 id=&#34;dei-punti-chiave&#34;&gt;Dei punti chiave&lt;/h2&gt;&#xA;&lt;p&gt;Questa pagina è molto lunga, in quanto ho voluto curare un documento capace di dare contesto su chi sono a chiunque sia interessato, sia questo un recruiter, un amico, o chiunque capiti sul mio sito.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>WhoAmI</title>
+				<link>http://localhost:1313/whoami/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/whoami/</guid>
+				<description>&lt;h2 id=&#34;mi-introduco&#34;&gt;Mi introduco&lt;/h2&gt;&#xA;&lt;p&gt;Sono Massimiliano Dello Spirito Santo, 21 anni.&lt;/p&gt;&#xA;&lt;p&gt;Programmo nel tempo libero da quando facevo le scuole medie.&lt;/p&gt;&#xA;&lt;p&gt;Mi sono diplomato in &lt;strong&gt;informatica e telecomunicazioni&lt;/strong&gt; al &lt;em&gt;Luigi dell&amp;rsquo;Erba di Castellana Grotte (BA)&lt;/em&gt; con voto &lt;strong&gt;100/100&lt;/strong&gt;.&lt;/p&gt;&#xA;&lt;h2 id=&#34;esperienza-lavorativa&#34;&gt;Esperienza lavorativa&lt;/h2&gt;&#xA;&lt;p&gt;d&lt;/p&gt;&#xA;&lt;h2 id=&#34;progetti-personali&#34;&gt;Progetti personali&lt;/h2&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;Una pagina portfolio generale, filtrabile per tipo di progetto, è visitabile qui: &lt;div class=&#34;incomplete&#34;&gt;Portoflio&lt;/div&gt;&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;p&gt;Per anni la mia esperienza con la programmazione si è misurata principalmente attraverso lo sviluppo di videogiochi.&lt;br&gt;&#xA;La mia &lt;strong&gt;pagina itch&lt;/strong&gt; è considerabile un portfolio abbastanza attendibile: &lt;a href=&#34;https://zsupermicrowave.itch.io/&#34;&gt;https://zsupermicrowave.itch.io/&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

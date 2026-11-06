@@ -1,0 +1,186 @@
+@use "sass:color";
+@import "https://www.nerdfonts.com/assets/css/webfont.css";
+
+$bg-color: #111716;
+$text-color: #848f88;
+$primary-color: #d3d3d1;
+$accent-color: #20bd88;
+
+$main-text-size: 20px;
+
+header {
+  display: sticky;
+  top: 0;
+
+  border-bottom-style: double;
+  border-bottom-width: 3px;
+  border-bottom-color: rgba(255, 255, 255, 0.05);
+
+  background: $bg-color;
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  grid-template-columns: minmax(0,1fr);
+
+  font-family: "montserrat";
+  font-size: $main-text-size;
+}
+
+main {
+  background: $bg-color;
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 10vh 10vh;
+}
+
+main {
+  padding: 0 18vw 55px 18vw;
+}
+
+footer {
+  display: sticky;
+  bottom: 0;
+
+  padding: 0em 2em 1em 2em;
+  
+  background: color.scale($bg-color, $lightness: 5%);
+  box-shadow: 0 0 40px 40px color.scale($bg-color, $lightness: 5%);
+ 
+  font-size: 0.9em;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+* {
+  color: $text-color;
+}
+
+h1 {
+  font-size: 2.5em
+}
+h2, h1, h3{
+  font-family: "jost";
+  color: $primary-color;
+  display: inline-block;
+  border-radius: 0.4em;
+  padding: 0.2em 0.4em;
+  background-color: color.scale($bg-color, $alpha: -25%);
+  box-shadow:
+    0 0 20px 10px $bg-color,
+    inset 0 0 25px 0px  color.scale($bg-color, $lightness: 10%);
+  //background-color: color.scale($bg-color, $lightness: 10%);
+}
+
+a {
+  color: $accent-color;
+  &:hover {
+    color: color.scale($accent-color, $lightness: 10%);
+  }
+}
+
+.incomplete {
+  color: rgb(183, 83, 83);
+}
+
+.timeline-row {
+  display: flex;
+
+  &:has(.timeline-main-container:hover) .timeline-side-line-icon {
+    transform: scale(1.1);
+  }
+}
+
+.timeline-text {
+  margin: 0 1em;
+  margin-bottom: 0.5em;
+}
+
+.timeline-side-line-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 15%;
+}
+
+.timeline-side-line-top-line {
+  width: 0.2em;
+  height: 100%;
+  border-radius: 0 0 0.1em 0.1em;
+  background-color: $text-color;
+}
+
+.timeline-side-line-bottom-line {
+  width: 0.2em;
+  height: 100%;
+  border-radius: 0.1em 0.1em 0 0;
+  background-color: $text-color;
+}
+
+.timeline-main-container {
+  width: 85%;
+  margin-top: 5px;
+  margin-bottom: 15px;
+  padding: 0.4em;
+  padding-bottom: 4px;
+  border-style: solid;
+  border-width: 0.2em;
+  border-radius: 1em;
+  border-color: $text-color;
+  transition: transform 0.1s linear;
+  &:hover {
+    border-color: $accent-color;
+    transform: scale(1.01);
+    .zoom-image-frame img {
+      transform: scale(1.1);
+      transition: transform 0.25s ease-out;
+    }
+    .timeline-entry-title {
+      color: $accent-color;
+    }
+  }
+}
+
+.timeline {
+  padding-left: 50px;
+}
+
+.timeline-side-line-icon {
+  color: $accent-color;
+  font-size: 85px;
+  margin: 30px 0;
+  transition: transform 0.1s linear;
+}
+
+.timeline-entry-title {
+  display: flex;
+  color: $primary-color;
+  margin: 0;
+  margin-bottom: 0.4em;
+}
+
+.zoom-image-frame {
+  display: block;
+  width: 100%;
+  border-radius: 0.4em;
+  overflow: clip;
+
+  img {
+    width: 100%;
+    height: auto;
+    transform: scale(1.0);
+    transition: transform 0.45s cubic-bezier(0.1, 0.5, 0.5, 1.0);
+  }
+}
+
+.separator {
+  flex-grow: 1
+}
+
+.timeline-time {
+  font-size: 22px;
+  align-self: last baseline;
+}

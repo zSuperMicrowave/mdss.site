@@ -1,0 +1,11 @@
+{{ define "main" }}
+  <center>
+    <h1>{{ .Title }}</h1>
+    {{ .Content }}
+  </center>
+  {{ range .Pages }}
+    <article>
+      <h2>{{ .Title }}</h2> {{ .Summary }}
+    </article>
+  {{ end }}
+{{ end }}

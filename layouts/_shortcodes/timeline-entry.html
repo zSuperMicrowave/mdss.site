@@ -1,0 +1,8 @@
+{{/*  WARN: THIS SHORTCODE IS NOT HTML-SAFE  */}}
+{{/*  It is possible to inject HTML trough markdown using this shortcode. */}}
+
+<div>
+  <h2 class="timeline-entry-title">{{ .Get "title" }}</h2>
+  <img src="{{- (resources.Get "images/grullshell-bg.png").RelPermalink -}}" alt="background image for {{ .Get "title" }}">
+  {{ .Inner }}
+</div>

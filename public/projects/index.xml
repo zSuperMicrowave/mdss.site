@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Projects on microdev</title>
+		<link>http://localhost:1313/projects/</link>
+		<description>Recent content in Projects on microdev</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 06 Nov 2026 16:53:13 +0100</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/projects/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Borsafrigo Simulator 2020</title>
+				<link>http://localhost:1313/projects/borsafrigo/</link>
+				<pubDate>Fri, 06 Nov 2026 16:53:13 +0100</pubDate>
+				<guid>http://localhost:1313/projects/borsafrigo/</guid>
+				<description>Un gioco FPS a ondate.</description>
+			</item>
+			<item>
+				<title>Touhou69</title>
+				<link>http://localhost:1313/projects/touhou69/</link>
+				<pubDate>Fri, 06 Nov 2026 16:53:13 +0100</pubDate>
+				<guid>http://localhost:1313/projects/touhou69/</guid>
+				<description>Gioco 2D costruito da zero in Java senza usare game engine. Parodia del famoso Bullethell &amp;lsquo;Touhou&amp;rsquo;</description>
+			</item>
+			<item>
+				<title>VecioTruck</title>
+				<link>http://localhost:1313/projects/veciotruck/</link>
+				<pubDate>Thu, 05 Nov 2026 16:53:13 +0100</pubDate>
+				<guid>http://localhost:1313/projects/veciotruck/</guid>
+				<description>Un gioco di guida di camion.</description>
+			</item>
+	</channel>
+</rss>

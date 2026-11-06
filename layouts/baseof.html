@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+
+{{ $opts := dict
+  "transpiler" "dartsass"
+}}
+
+<html>
+  <head>
+    <meta charset="utf-8">
+    {{ with resources.Get "style.scss" | toCSS $opts | minify }}
+      <link rel="stylesheet" href="{{ .RelPermalink }}">
+    {{ end }}
+    <title>{{ .Page.Title }}</title>
+  </head>
+  <body>
+    <header>
+      {{ partial "menu.html" (dict "menuID" "main" "page" .) }}
+    </header>
+    <main>
+      {{ block "main" . }}
+      
+      {{ end }}
+    </main>
+    <footer>
+      Every part of this site was coded by a human. Not that I dislike LLMs, but what is it that we should be looking for in the era of AI if not for passionate humans? | Made with love by zSuperMicrowave_ | Technologies: Hugo; SASS.
+    </footer>
+  </body>
+</html>

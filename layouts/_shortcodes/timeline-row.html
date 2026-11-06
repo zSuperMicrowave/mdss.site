@@ -1,0 +1,15 @@
+<div class="timeline-row">
+  <div class="timeline-side-line-container">
+    <div class="timeline-side-line-top-line"></div>
+    <i class="timeline-side-line-icon nf {{ .Get "icon" }}"></i>
+    <div class="timeline-side-line-bottom-line"></div>
+  </div>
+
+  <div class="timeline-main-container">
+    <h2 class="timeline-entry-title">{{ .Get "title" }}<div class="separator"></div><div class="timeline-time">{{ .Get "from" }} - {{ .Get "to" }}</div></h2>
+    <div class="zoom-image-frame">
+      <img class="zoom-image" src="{{- (resources.Get (printf "images/%s" (.Get "image"))).RelPermalink -}}" alt="background image for {{ .Get "title" }}">
+    </div>
+    <div class="timeline-text">{{ .Inner | .Page.RenderString }}</div>
+  </div>
+</div>

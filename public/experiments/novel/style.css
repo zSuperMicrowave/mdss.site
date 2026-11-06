@@ -1,0 +1,19 @@
+body {
+  background-color: rgb(0, 0, 0);
+}
+* {
+  font-family: "Noto Sans Mono";
+  color: white;
+}
+h1 {
+  color: rgb(27, 92, 76);
+}
+p {
+  color: red;
+}
+div {
+  white-space: pre-wrap;
+}
+button {
+  text-color: black;
+}

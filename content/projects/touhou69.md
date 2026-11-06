@@ -1,0 +1,13 @@
++++
+date = '2026-11-06T16:53:13+01:00'
+draft = true
+title = 'Touhou69'
+tags = ['gamedev', 'java']
+summary = "Gioco 2D costruito da zero in Java senza usare game engine. Parodia del famoso Bullethell 'Touhou'"
++++
+
+## Una build per un progetto scolastico è disponibile al seguente link: {{<incomplete>}}se vedi questo testo ho dimenticato di mettere il link, scusa ): {{</incomplete>}}
+
+La build più recente risale al 2024, purtroppo però non è pubblica.
+
+Questa pagina è ancora in fase di scrittura.

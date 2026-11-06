@@ -1,0 +1,8 @@
+{{- $tag := .Get 0 -}}
+{{- $label := .Get 1 | default $tag -}}
+{{- with site.GetPage (printf "/tags/%s" (urlize $tag)) -}}
+  <a href="{{ .RelPermalink }}">#{{ $label }}</a>
+{{- else -}}
+  {{- warnf "Tag not found: %s in %s." $tag .Position -}}
+  <span class="incomplete" title="Tag not found: {{ $tag }}">#{{ $label }}(<b class="incomplete">Error</b>)</span>
+{{- end -}}

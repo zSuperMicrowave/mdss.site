@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Linux on microdev</title>
+		<link>http://localhost:1313/tags/linux/</link>
+		<description>Recent content in Linux on microdev</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 05 Nov 2026 17:53:13 +0100</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/tags/linux/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Filosofia del progetto</title>
+				<link>http://localhost:1313/projects/grullshell/overview/</link>
+				<pubDate>Thu, 05 Nov 2026 17:53:13 +0100</pubDate>
+				<guid>http://localhost:1313/projects/grullshell/overview/</guid>
+				<description>Scopri quali sono gli obiettivi del progetto e perché potrebbe interessarti se usi Linux.</description>
+			</item>
+			<item>
+				<title>Grullshell/GrullOS</title>
+				<link>http://localhost:1313/projects/grullshell/</link>
+				<pubDate>Thu, 05 Nov 2026 17:53:13 +0100</pubDate>
+				<guid>http://localhost:1313/projects/grullshell/</guid>
+				<description>&lt;p&gt;Grullshell è una Desktop Shell per Linux sperimentale che prova a introdurre nuovi concetti nella gestione di file, progetti, veste grafica e produttività.&lt;br&gt;&#xA;La uso abitualmente sul mio sistema nonostante sia in via di sviluppo. Al momento è sviluppata con Quickshell (Che si basa su QtQuick e utilizza QML come linguaggio), è installata su Fedora e si interfaccia con il Desktop Environment Niri.&lt;/p&gt;&#xA;&lt;p&gt;L&amp;rsquo;obiettivo non è creare &amp;ldquo;Il nuovo OS definitivo&amp;rdquo; o l&amp;rsquo;ennesimo wrapper di modelli IA, ma dimostrare che nel 2026 è ancora possibile sperimentare con la User Experience come si faceva negli anni 90.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Grullshell</title>
+				<link>http://localhost:1313/projects/grullshell/grullshell_overview/</link>
+				<pubDate>Thu, 05 Nov 2026 16:53:13 +0100</pubDate>
+				<guid>http://localhost:1313/projects/grullshell/grullshell_overview/</guid>
+				<description>Cos&amp;rsquo;è Grullshell? Come funziona? Quali feature avrà? Scoprilo cliccando su questo post.</description>
+			</item>
+			<item>
+				<title>Test Post</title>
+				<link>http://localhost:1313/posts/test-post/</link>
+				<pubDate>Mon, 02 Nov 2026 17:53:13 +0100</pubDate>
+				<guid>http://localhost:1313/posts/test-post/</guid>
+				<description>&lt;p&gt;viva la fica&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>
