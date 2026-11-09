@@ -14,7 +14,7 @@
   </head>
   <body>
     <header>
-      {{ partial "menu.html" (dict "menuID" "main" "page" .) }}
+      {{ block "header" . }}{{ partial "menu.html" (dict "menuID" "main" "page" .) }}{{ end }}
     </header>
     <main>
       {{ block "main" . }}

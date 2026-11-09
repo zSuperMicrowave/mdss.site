@@ -184,3 +184,12 @@ a {
   font-size: 22px;
   align-self: last baseline;
 }
+
+.whoami-header {
+  padding: 0 12vw;
+  display: flex;
+}
+
+.whoami-header-element {
+  flex: auto;
+}

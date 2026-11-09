@@ -1,3 +1,6 @@
 baseURL = 'https://example.org/'
 locale = 'en-us'
 title = 'microdev'
+
+[params]
+  myAge = 21

@@ -1,3 +1,7 @@
++++
+title = 'Home'
++++
+
 # 👋 Welcome to microdev.blog, my personal website and blog!
 
 Here you can find many different things! Projects, experiments, drawings, life lessons, memes... Whatever comes to my mind, I'll probably write it down somewhere in here.
