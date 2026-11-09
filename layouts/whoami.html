@@ -1,15 +1,14 @@
 {{ define "header" }}
   <div class="whoami-header">
-    <div class="whoami-header-element">Ciao
-      <image src="{{- (resources.Get "images/whoami-header-pfp-test.png").RelPermalink -}}" style="width:300px"></image>
+    <div class="whoami-header-element">
+      <image src="{{- (resources.Get "images/whoami-header-pfp-test.png").RelPermalink -}}" style="width: 600px"></image>
     </div>
     <div class="whoami-header-element">
-      <h2>Ehilà! 👋</h2>
-      <p>Mi presento, sono <b>Massimiliano Dello Spirito Santo</b>, {{ site.Params.myAge }} anni.</p>
-      <p>Programmo nel tempo libero da quando frequentavo le scuole medie.</p>
-      <p>Nel 2024 mi sono diplomato in <b>Informatica e Telecomunicazioni</b> al <i>Luigi dell'Erba di Castellana Grotte (BA)</i> con voto <b>100/100</b>.</p>
+      {{- with .Resources.Get "header.md" -}}
+        {{ .Content }}
+      {{- end -}}
     </div>
-    <div class="whoami-header-element">
+    <div class="whoami-header-element" style="width: 670px">
       <div><i class="nf nf-dev-linkedin"></i> <a href="https://www.linkedin.com/in/maxdss">linkedin.com/in/maxdss</a></div>
       <div><i class="nf nf-dev-github"></i> <a href="https://github.com/zSuperMicrowave">github.com/zSuperMicrowave</a></div>
       <div><i class="nf nf-fa-itch_io"></i> <a href="https://zsupermicrowave.itch.io/">zsupermicrowave.itch.io</a></div>
