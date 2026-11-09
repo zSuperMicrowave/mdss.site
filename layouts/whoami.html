@@ -1,9 +1,9 @@
 {{ define "header" }}
   <div class="whoami-header">
     <div class="whoami-header-element">
-      <image src="{{- (resources.Get "images/whoami-header-pfp-test.png").RelPermalink -}}" style="width: 600px"></image>
+      <image src="{{- (resources.Get "images/whoami-header-pfp-test.png").RelPermalink -}}" style="width: 580px"></image>
     </div>
-    <div class="whoami-header-element">
+    <div class="whoami-header-element" style="margin: 0 20px">
       {{- with .Resources.Get "header.md" -}}
         {{ .Content }}
       {{- end -}}
@@ -17,6 +17,7 @@
 {{ end }}
 
 {{ define "main" }}
+  <div class="whoami-start"></div>
   <article>
     {{ .Content }}
   </article>
