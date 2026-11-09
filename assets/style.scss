@@ -111,6 +111,7 @@ a {
   height: 100%;
   border-radius: 0 0 0.1em 0.1em;
   background-color: $text-color;
+  margin-bottom: 20px;
 }
 
 .timeline-side-line-bottom-line {
@@ -118,6 +119,7 @@ a {
   height: 100%;
   border-radius: 0.1em 0.1em 0 0;
   background-color: $text-color;
+  margin-top: 20px;
 }
 
 .timeline-main-container {
@@ -151,7 +153,7 @@ a {
 .timeline-side-line-icon {
   color: $accent-color;
   font-size: 85px;
-  margin: 30px 0;
+  margin: 10px;
   transition: transform 0.1s linear;
 }
 
