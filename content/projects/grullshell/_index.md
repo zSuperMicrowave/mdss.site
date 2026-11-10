@@ -2,7 +2,7 @@
 date = '2026-11-05T17:53:13+01:00'
 draft = true
 title = 'Grullshell/GrullOS'
-tags = ['linux']
+technologies = ['linux', "git", "qml", "javascript"]
 +++
 
 Grullshell è una Desktop Shell per Linux sperimentale che prova a introdurre nuovi concetti nella gestione di file, progetti, veste grafica e produttività.  

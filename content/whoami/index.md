@@ -5,16 +5,16 @@ menus: 'main'
 draft: true
 ---
 
-{{<timeline-row title="Grullshell Desktop Environment" from="Mag 2026" to="In corso" icon="nf-cod-gear" kind="Progetto personale" image="grullshell-bg.png">}}
+{{<timeline-row title="Grullshell Desktop Environment" from="Mag 2026" to="In corso" icon="nf-cod-gear" kind="Progetto personale" image="grullshell-bg.png" page="projects/grullshell">}}
 Desktop Shell costruita con Quickshell, basata su Niri, attualmente in uso sul mio computer con distro Fedora.  
 {{</timeline-row>}}
 
-{{<timeline-row title="Veciotruck" from="Lug 2025" to="Feb 2026" icon="nf-cod-game" kind="Progetto personale" image="veciotruck-bg.png">}}
+{{<timeline-row title="Veciotruck" from="Lug 2025" to="Feb 2026" icon="nf-cod-game" kind="Progetto personale" image="veciotruck-bg.png" page="projects/veciotruck">}}
 Videogioco di guida di camion.  
 La fisica del veicolo è stata implementata da zero utilizzando la fisica dei corpi rigidi di Godot.
 {{</timeline-row>}}
 
-{{<timeline-row title="Digital Sistemi S.R.L." from="Set 2024" to="Ott 2024" icon="nf-fa-suitcase" kind="Esperienza lavorativa" image="digitalsistemi-bg.png">}}
+{{<timeline-row title="Digital Sistemi S.R.L." from="Set 2024" to="Ott 2024" icon="nf-fa-suitcase" kind="Esperienza lavorativa" image="digitalsistemi-bg.png" link="https://digitalsistemi.com/">}}
 Percorso di PCTO presso Digital Sistemi S.R.L. a Conversano (BA)
 {{</timeline-row>}}
 
@@ -22,7 +22,7 @@ Percorso di PCTO presso Digital Sistemi S.R.L. a Conversano (BA)
 Simulatore dell'acustica di motori a 4 tempi a combustione interna
 {{</timeline-row>}}
 
-{{<timeline-row title="Dyrecta Lab S.R.L." from="Giu 2023" to="Giu 2023" icon="nf-fa-suitcase" kind="Esperienza lavorativa" image="dyrectalab-bg.png">}}
+{{<timeline-row title="Dyrecta Lab S.R.L." from="Giu 2023" to="Giu 2023" icon="nf-fa-suitcase" kind="Esperienza lavorativa" image="dyrectalab-bg.png" link="https://www.dyrecta.com/">}}
 Percorso di PCTO presso Dyrecta Lab S.R.L. a Conversano (BA)
 {{</timeline-row>}}
 

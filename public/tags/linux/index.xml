@@ -21,13 +21,6 @@
 				<description>Scopri quali sono gli obiettivi del progetto e perché potrebbe interessarti se usi Linux.</description>
 			</item>
 			<item>
-				<title>Grullshell/GrullOS</title>
-				<link>http://localhost:1313/projects/grullshell/</link>
-				<pubDate>Thu, 05 Nov 2026 17:53:13 +0100</pubDate>
-				<guid>http://localhost:1313/projects/grullshell/</guid>
-				<description>&lt;p&gt;Grullshell è una Desktop Shell per Linux sperimentale che prova a introdurre nuovi concetti nella gestione di file, progetti, veste grafica e produttività.&lt;br&gt;&#xA;La uso abitualmente sul mio sistema nonostante sia in via di sviluppo. Al momento è sviluppata con Quickshell (Che si basa su QtQuick e utilizza QML come linguaggio), è installata su Fedora e si interfaccia con il Desktop Environment Niri.&lt;/p&gt;&#xA;&lt;p&gt;L&amp;rsquo;obiettivo non è creare &amp;ldquo;Il nuovo OS definitivo&amp;rdquo; o l&amp;rsquo;ennesimo wrapper di modelli IA, ma dimostrare che nel 2026 è ancora possibile sperimentare con la User Experience come si faceva negli anni 90.&lt;/p&gt;</description>
-			</item>
-			<item>
 				<title>Grullshell</title>
 				<link>http://localhost:1313/projects/grullshell/grullshell_overview/</link>
 				<pubDate>Thu, 05 Nov 2026 16:53:13 +0100</pubDate>

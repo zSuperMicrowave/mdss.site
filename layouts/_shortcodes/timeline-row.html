@@ -1,3 +1,13 @@
+{{- $url := "" -}}
+{{- $target := "_self" -}}
+
+{{- with .Get "page" -}}
+  {{- $url = ref $.Page . -}}
+{{- else }}
+  {{- $url = .Get "link" -}}
+  {{- $target = "_blank" -}}
+{{- end -}}
+
 <div class="timeline-row">
   <div class="timeline-side-line-container">
     <div class="timeline-side-line-top-line"></div>
@@ -8,10 +18,13 @@
   </div>
 
   <div class="timeline-main-container">
-    <h2 class="timeline-entry-title">{{ .Get "title" }}<div class="separator"></div><div class="timeline-time">{{ .Get "from" }} - {{ .Get "to" }}</div></h2>
-    <div class="zoom-image-frame">
-      <img class="zoom-image" src="{{- (resources.Get (printf "images/%s" (.Get "image"))).RelPermalink -}}" alt="background image for {{ .Get "title" }}">
-    </div>
-    <div class="timeline-text">{{ .Inner | .Page.RenderString }}</div>
+    <a class="timeline-link" href="{{ $url }}" target="{{ $target }}">
+      <h2 class="timeline-entry-title">{{ .Get "title" }}<div class="separator"></div><div class="timeline-time">{{ .Get "from" }} - {{ .Get "to" }}</div></h2>
+      <div class="zoom-image-frame">
+        <img class="zoom-image" src="{{- (resources.Get (printf "images/%s" (.Get "image"))).RelPermalink -}}" alt="background image for {{ .Get "title" }}">
+      </div>
+      <div class="timeline-text">{{ .Inner | .Page.RenderString }}</div>
+    </a>
   </div>
+  
 </div>

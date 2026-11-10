@@ -2,7 +2,8 @@
 date = '2026-11-06T16:53:13+01:00'
 draft = true
 title = 'Touhou69'
-tags = ['gamedev', 'java']
+tags = ['gamedev']
+technologies = ["java"]
 summary = "Gioco 2D costruito da zero in Java senza usare game engine. Parodia del famoso Bullethell 'Touhou'"
 +++
 
