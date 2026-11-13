@@ -3,8 +3,15 @@ date = '2026-11-06T16:53:13+01:00'
 draft = true
 title = 'Borsafrigo Simulator 2020'
 tags = ['gamedev']
+
+# Must have
+summary = "Un gioco FPS a ondate con protagonista una borsafrigo robotica."
+
+# Must have for CV
+experience_type = "Progetto personale"
 technologies = ["godot", "git"]
-summary = "Un gioco FPS a ondate."
+tech_usage.godot = "Motore di gioco usato per lo sviluppo del progetto."
+tech_usage.git = "Sistema di versioning utilizzato."
 +++
 
 ## Una build del 2020 è pubblica e scaricabile per Linux e Windows al seguente link: https://zsupermicrowave.itch.io/borsafrigo-simulator-2020

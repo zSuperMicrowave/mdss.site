@@ -5,15 +5,22 @@
   </center>
   {{ range .Pages }}
     <article>
-      <h2 class="timeline-entry-title">{{ .Title }}<div class="separator"></div><div class="timeline-time">Progetto personale</div></h2>
+      <h2 class="timeline-entry-title">{{ .Title }}<div class="separator"></div><div class="timeline-time">{{ .Params.experience_type }}</div></h2>
       <div style="margin: 0 20px">
-        <p>
-          <b>Riassunto: </b>
-          {{ .Summary }}<br>
+        <p style="padding-left: 20px; text-indent: -20px;">
+          <b>Riassunto:<br></b>
+          <i>{{ .Summary }}</i>
         </p>
-        <p>
-        <b><a href=".">#{{ $.Title }}</a>:</b> {{ index .Params.tech_usage $.Title }}
-        </p>
+        {{ range $k, $v := .Params.tech_usage}}
+          {{ $link := site.GetPage (printf "/technologies/%s" $k )}}
+          <div style="padding-left: 20px; text-indent: -20px; margin: 5px 0;" >> 
+            {{ if eq $k (strings.ToLower $.Title) }}
+              <b><i><a href="{{ $link }}">#{{ $k }}</a>: {{ $v }}</i></b>
+            {{ else }}
+              <a href="{{ $link }}">#{{ $k }}</a>: {{ $v }}
+            {{ end }}
+          </div>
+        {{ end }}
       </div>
     </article>
   {{ end }}

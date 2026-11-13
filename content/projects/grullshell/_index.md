@@ -1,8 +1,19 @@
 +++
 date = '2026-11-05T17:53:13+01:00'
 draft = true
-title = 'Grullshell/GrullOS'
-technologies = ['linux', "git", "qml", "javascript"]
+title = 'Grullshell'
+
+# Must have
+summary = "Desktop Shell sperimentale per Linux che prova a introdurre nuovi concetti nella gestioen di file, progetti, veste grafica e produttività."
+
+# Must have for CV
+experience_type = "Progetto personale"
+technologies = ['linux', "git", "qml", "javascript", "quickshell"]
+tech_usage.linux = "È il sistema operativo sul quale lavora Grullshell, nonché l'OS che uso giornalmente sul mio PC, distribuzione Fedora per l'esattezza."
+tech_usage.git = "Sistema di versioning utilizzato."
+tech_usage.qml = "Linguaggio usato da Quickshell per definire l'interfaccia grafica e vari componenti della shell."
+tech_usage.quickshell = "Framework utilizzato per la progettazione della shell, usa QML come linguaggio"
+tech_usage.javascript = "Linguaggio utilizzato da QML per la scrittura di funzioni"
 +++
 
 Grullshell è una Desktop Shell per Linux sperimentale che prova a introdurre nuovi concetti nella gestione di file, progetti, veste grafica e produttività.  

@@ -2,6 +2,16 @@
 date = '2026-11-10T12:40:59+01:00'
 draft = true
 title = 'Engine Simulator'
+
+# Must have
+summary = "Simulatore dell'acustica di un motore a combustione interna a pistoni a 4 tempi. Fortemente ispirato dal lavoro di AngeTheGreat."
+
+# Must have for CV
+experience_type = "Progetto personale"
 technologies = ["godot", "git"]
+tech_usage.godot = "Motore di gioco usato per lo sviluppo del progetto."
+tech_usage.git = "Sistema di versioning utilizzato."
 +++
+
+
 
