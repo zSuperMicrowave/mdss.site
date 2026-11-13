@@ -1,7 +1,7 @@
 {{ define "header" }}
   <div class="whoami-header">
     <div class="whoami-header-element">
-      <image src="{{- (resources.Get "images/whoami-header-pfp-test.png").RelPermalink -}}" style="width: 580px"></image>
+      <img src="{{- (resources.Get "images/whoami-header-pfp-test.png").RelPermalink -}}" style="width: 580px"></img>
     </div>
     <div class="whoami-header-element" style="margin: 0 20px">
       {{- with .Resources.Get "header.md" -}}
