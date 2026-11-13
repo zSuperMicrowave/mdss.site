@@ -1,0 +1,95 @@
+@use "colors" as *;
+
+
+.timeline-time {
+  font-size: 22px;
+  align-self: last baseline;
+}
+
+.timeline-link {
+  color: none;
+  text-decoration: none;
+  &:hover {
+    color: none;
+  }
+  width: 100%;
+  height: 100%;
+}
+
+.timeline-row {
+  display: flex;
+
+  &:has(.timeline-main-container:hover) .timeline-side-line-icon {
+    transform: scale(1.1);
+  }
+}
+
+.timeline-text {
+  margin: 0 1em;
+  margin-bottom: 0.5em;
+}
+
+.timeline-side-line-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 15%;
+}
+
+.timeline-side-line-top-line {
+  width: 0.2em;
+  height: 100%;
+  border-radius: 0 0 0.1em 0.1em;
+  background-color: $text-color;
+  margin-bottom: 20px;
+}
+
+.timeline-side-line-bottom-line {
+  width: 0.2em;
+  height: 100%;
+  border-radius: 0.1em 0.1em 0 0;
+  background-color: $text-color;
+  margin-top: 20px;
+}
+
+.timeline-main-container {
+  width: 85%;
+  margin-top: 5px;
+  margin-bottom: 15px;
+  padding: 0.4em;
+  padding-bottom: 4px;
+  border-style: solid;
+  border-width: 0.2em;
+  border-radius: 1em;
+  border-color: $text-color;
+  transition: transform 0.1s linear;
+  &:hover {
+    border-color: $accent-color;
+    transform: scale(1.01);
+    .zoom-image-frame img {
+      transform: scale(1.1);
+      transition: transform 0.25s ease-out;
+    }
+    .timeline-entry-title {
+      color: $accent-color;
+    }
+  }
+}
+
+.timeline {
+  padding-left: 50px;
+}
+
+.timeline-side-line-icon {
+  color: $accent-color;
+  font-size: 85px;
+  margin: 10px;
+  transition: transform 0.1s linear;
+}
+
+.timeline-entry-title {
+  display: flex;
+  color: $primary-color;
+  margin: 0;
+  margin-bottom: 0.4em;
+}
