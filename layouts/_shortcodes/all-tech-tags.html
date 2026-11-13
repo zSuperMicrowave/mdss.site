@@ -1,0 +1,7 @@
+{{ with site.Taxonomies.technologies }}
+  {{ range $tech, $_ := . }}
+    {{- with site.GetPage (printf "/technologies/%s" (urlize $tech)) -}}
+      <a href="{{ .RelPermalink }}">#{{ $tech }}</a><span> </span>
+    {{- end -}}
+  {{ end }}
+{{ end }}

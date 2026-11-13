@@ -5,6 +5,8 @@ title = 'Touhou69'
 tags = ['gamedev']
 technologies = ["java"]
 summary = "Gioco 2D costruito da zero in Java senza usare game engine. Parodia del famoso Bullethell 'Touhou'"
+tech_usage.java = "Unico linguaggio di programmazione utilizzato nel progetto. Non è stato usato altro."
+experience_type = "Progetto personale"
 +++
 
 ## Una build per un progetto scolastico è disponibile al seguente link: {{<incomplete>}}se vedi questo testo ho dimenticato di mettere il link, scusa ): {{</incomplete>}}

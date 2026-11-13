@@ -1,11 +1,12 @@
 {{ define "main" }}
   <center>
-    <h1>{{ .Title }}</h1>
+    <h1>{{ .Title }}{{ .Kind }}</h1>
     {{ .Content }}
   </center>
   {{ range .Pages }}
     <article>
-      <h2>{{ .Title }}</h2> {{ .Summary }}
+      <div class="post-card-title"><h2>{{ .Title }}</h2></div>
+      {{ .Summary }}
     </article>
   {{ end }}
 {{ end }}
