@@ -1,17 +1,26 @@
 {{ define "header" }}
-  <div class="whoami-header">
-    <div class="whoami-header-element">
-      <img src="{{- (resources.Get "images/whoami-header-pfp-test.png").RelPermalink -}}" style="width: 580px"></img>
+  <div id="whoami-header">
+    <div id="whoami-header-left">
+      <div id="whoami-side-img-container">
+        <img src="{{- (resources.Get "images/whoami-header-pfp-test.png").RelPermalink -}}" class ="whoami-side-image"></img>
+      </div>
+      <div id="whoami-links-container-mobile">
+        <div><a href="https://www.linkedin.com/in/maxdss"><i class="nf nf-dev-linkedin"></i></a></div>
+        <div><a href="https://github.com/zSuperMicrowave"><i class="nf nf-dev-github"></i></a></div>
+        <div><a href="https://zsupermicrowave.itch.io/"><i class="nf nf-fa-itch_io"></i></a></div>
+      </div>
     </div>
-    <div class="whoami-header-element" style="margin: 0 20px">
+    <div id="whoami-header-center">
       {{- with .Resources.Get "header.md" -}}
         {{ .Content }}
       {{- end -}}
     </div>
-    <div class="whoami-header-element" style="width: 670px">
-      <div><i class="nf nf-dev-linkedin"></i> <a href="https://www.linkedin.com/in/maxdss">linkedin.com/in/maxdss</a></div>
-      <div><i class="nf nf-dev-github"></i> <a href="https://github.com/zSuperMicrowave">github.com/zSuperMicrowave</a></div>
-      <div><i class="nf nf-fa-itch_io"></i> <a href="https://zsupermicrowave.itch.io/">zsupermicrowave.itch.io</a></div>
+    <div id="whoami-header-right">
+      <div id="whoami-links-container">
+        <div><i class="nf nf-dev-linkedin"></i> <a href="https://www.linkedin.com/in/maxdss">linkedin.com/in/maxdss</a></div>
+        <div><i class="nf nf-dev-github"></i> <a href="https://github.com/zSuperMicrowave">github.com/zSuperMicrowave</a></div>
+        <div><i class="nf nf-fa-itch_io"></i> <a href="https://zsupermicrowave.itch.io/">zsupermicrowave.itch.io</a></div>
+      </div>
     </div>
   </div>
 {{ end }}

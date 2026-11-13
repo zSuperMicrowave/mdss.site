@@ -4,7 +4,7 @@
 @use "colors" as *;
 @import "https://www.nerdfonts.com/assets/css/webfont.css";
 
-$main-text-size: 20px;
+$main-text-size: max(1.05vw, 1.2vh, 18px);
 
 header {
   display: sticky;

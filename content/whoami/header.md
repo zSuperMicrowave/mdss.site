@@ -8,6 +8,3 @@ Nel 2024 mi sono diplomato in **Informatica e Telecomunicazioni** al *Luigi dell
 
 {{<br>}}
 {{<tech-tag linux>}} {{<tech-tag cpp>}} {{<tech-tag godot>}} {{<tech-tag python>}} {{<tech-tag qml>}} {{<tech-tag git>}} {{<tech-tag docker>}} {{<tech-tag java>}}
-
-All tech:
-{{<all-tech-tags>}}
