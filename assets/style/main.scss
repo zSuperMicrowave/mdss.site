@@ -37,11 +37,12 @@ main {
 }
 
 article {
-  padding: 0 25vw 55px 25vw;
+  padding: 0 5vw 55px 5vw;
 }
 
 footer {
-  display: sticky;
+  display: flex;
+  align-items: stretch;
   bottom: 0;
 
   padding: 0em 2em 1em 2em;
@@ -49,8 +50,17 @@ footer {
   background: color.scale($bg-color, $lightness: 5%);
   box-shadow: 0 0 40px 40px color.scale($bg-color, $lightness: 5%);
  
-  font-size: 0.9em;
+  font-size: 0.8em;
   color: rgba(255, 255, 255, 0.5);
+
+  text-align: center;
+}
+
+hr.vr {
+  width: 0px;
+  border-style: solid;
+  margin: 3px 10px;
+  opacity: 0.5
 }
 
 * {
