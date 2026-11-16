@@ -113,6 +113,7 @@ a {
   color: $accent-color;
   &:hover {
     color: color.scale($accent-color, $lightness: 10%);
+    font-weight: 600;
   }
 }
 
