@@ -24,7 +24,7 @@
   border-width: 0.2em;
   border-radius: 1em;
   border-color: $text-color;
-  
+
   transition: transform 0.1s linear;
   &:hover {
     border-color: $accent-color;
@@ -33,7 +33,7 @@
       transform: scale(1.1);
       transition: transform 0.25s ease-out;
     }
-    .timeline-entry-title {
+    .timeline-title-container > h2 {
       color: $accent-color;
     }
   }
