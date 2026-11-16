@@ -5,7 +5,26 @@
 @use "rwd" as *;
 @import "https://www.nerdfonts.com/assets/css/webfont.css";
 
-$main-text-size: max(calc(0.3vw + 14px), 1.2vh, 16px);
+
+html {
+  font-size: 1.2rem;
+}
+
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  grid-template-columns: minmax(0,1fr);
+
+  font-family: "montserrat";
+}
+
+
+.wrapper-center-column {
+  max-width: calc(500px + 20vw);
+}
 
 header {
   display: sticky;
@@ -18,17 +37,6 @@ header {
   background: $bg-color;
 }
 
-body {
-  margin: 0;
-  min-height: 100dvh;
-  display: grid;
-  grid-template-rows: auto 1fr auto;
-  grid-template-columns: minmax(0,1fr);
-
-  font-family: "montserrat";
-  font-size: $main-text-size;
-}
-
 main {
   background: $bg-color;
   background-image:
@@ -38,15 +46,19 @@ main {
 }
 
 article {
+  display: flex;
+  flex-flow: column;
+  align-items: center;
   padding: 0 5vw 55px 5vw;
 }
 
 footer {
   display: flex;
-  align-items: stretch;
+  align-items: center;
+  justify-content: space-between;
   bottom: 0;
 
-  padding: 0em 2em 1em 2em;
+  padding: 0 1rem 0.5rem 1rem;
   
   background: color.scale($bg-color, $lightness: 5%);
   box-shadow: 0 0 40px 40px color.scale($bg-color, $lightness: 5%);
@@ -55,13 +67,20 @@ footer {
   color: rgba(255, 255, 255, 0.5);
 
   text-align: center;
+
+  & > div {
+    flex-grow: 1;
+  }
 }
 
 hr.vr {
+  align-self: stretch;
+  min-height: 1rem;
+
   width: 0px;
   border-style: solid;
   margin: 3px 10px;
-  opacity: 0.5
+  opacity: 0.1
 }
 
 * {
