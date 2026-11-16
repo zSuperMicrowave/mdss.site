@@ -3,6 +3,7 @@
 @use "timeline" as *;
 @use "colors" as *;
 @use "rwd" as *;
+@use "helpers" as *;
 @import "https://www.nerdfonts.com/assets/css/webfont.css";
 
 
@@ -91,16 +92,20 @@ h1 {
   font-size: 2.5em
 }
 h2, h1, h3{
-  font-family: "jost";
   color: $primary-color;
-  display: inline-block;
+  font-family: "jost";
+  margin: 5px 0;
+}
+
+
+
+.ghosty {
   border-radius: 0.4em;
   padding: 0.2em 0.4em;
   background-color: color.scale($bg-color, $alpha: -25%);
   box-shadow:
     0 0 20px 10px $bg-color,
     inset 0 0 25px 0px  $bg-ter-color;
-  //background-color: color.scale($bg-color, $lightness: 10%);
 }
 
 a {

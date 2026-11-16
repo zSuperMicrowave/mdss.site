@@ -3,7 +3,7 @@
 
 .timeline-row {
   display: grid;
-  grid-template-columns: auto auto;
+  grid-template-columns: 150px 1fr;
 
   &:has(.timeline-main-container:hover) .timeline-side-line-icon {
     transform: scale(1.1);
@@ -11,14 +11,20 @@
 }
 
 .timeline-main-container {
-  margin-top: 5px;
-  margin-bottom: 15px;
+  display: flex;
+  flex-flow: column;
+  text-decoration: none;
+
+  margin: 10px 0;
+
   padding: 0.4em;
-  padding-bottom: 4px;
+  gap: 0.4em;
+
   border-style: solid;
   border-width: 0.2em;
   border-radius: 1em;
   border-color: $text-color;
+  
   transition: transform 0.1s linear;
   &:hover {
     border-color: $accent-color;
@@ -33,31 +39,26 @@
   }
 }
 
+.timeline-title-container {
+  display: flex;
+  justify-content: space-between;
+}
+
 .timeline-side-line-container {
-  width: 150px;
   display: flex;
   flex-direction: column;
   align-items: center;
 }
 
 .timeline-time {
-  font-size: 22px;
+  font-family: "jost";
+  font-weight: 800;
   align-self: last baseline;
-}
-
-.timeline-link {
-  color: none;
-  text-decoration: none;
-  &:hover {
-    color: none;
-  }
-  width: 100%;
-  height: 100%;
 }
 
 .timeline-text {
   margin: 0 1em;
-  margin-bottom: 0.5em;
+  margin-bottom: 0;
 }
 
 .timeline-side-line-top-line {
@@ -76,22 +77,9 @@
   margin-top: 20px;
 }
 
-
-
-.timeline {
-  padding-left: 50px;
-}
-
 .timeline-side-line-icon {
   color: $accent-color;
   font-size: 85px;
   margin: 10px;
   transition: transform 0.1s linear;
-}
-
-.timeline-entry-title {
-  display: flex;
-  color: $primary-color;
-  margin: 0;
-  margin-bottom: 0.4em;
 }
