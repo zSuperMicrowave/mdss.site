@@ -1,0 +1,14 @@
+// Medium
+article.pad-rwd {
+  padding: 0 15vw 55px 15vw;
+}
+@media screen and (max-width: 600px) { // Small
+  article.pad-rwd {
+    padding: 0 5vw 55px 5vw;
+  }
+}
+@media screen and (min-width: 1200px) { // Large
+  article.pad-rwd {
+    padding: 0 25vw 55px 25vw;
+  }
+}

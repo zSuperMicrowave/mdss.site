@@ -2,9 +2,10 @@
 @use "whoami" as *;
 @use "timeline" as *;
 @use "colors" as *;
+@use "rwd" as *;
 @import "https://www.nerdfonts.com/assets/css/webfont.css";
 
-$main-text-size: max(1.05vw, 1.2vh, 18px);
+$main-text-size: max(calc(0.3vw + 14px), 1.2vh, 16px);
 
 header {
   display: sticky;
