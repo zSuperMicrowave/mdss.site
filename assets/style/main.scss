@@ -9,8 +9,14 @@
 
 html {
   font-size: 1.2rem;
+  overflow-wrap: anywhere;
+  scrollbar-color: $bg-ter-color $bg-color;
+  scrollbar-width: thin;
 }
 
+p {
+  margin: 0.5rem 0 0 1rem;
+}
 
 body {
   margin: 0;
@@ -20,11 +26,6 @@ body {
   grid-template-columns: minmax(0,1fr);
 
   font-family: "montserrat";
-}
-
-
-.wrapper-center-column {
-  max-width: calc(500px + 20vw);
 }
 
 header {
