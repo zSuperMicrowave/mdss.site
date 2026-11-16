@@ -12,8 +12,8 @@ technologies = ['linux', "git", "qml", "javascript", "quickshell"]
 tech_usage.linux = "È il sistema operativo sul quale lavora Grullshell, nonché l'OS che uso giornalmente sul mio PC, distribuzione Fedora per l'esattezza."
 tech_usage.git = "Sistema di versioning utilizzato."
 tech_usage.qml = "Linguaggio usato da Quickshell per definire l'interfaccia grafica e vari componenti della shell."
-tech_usage.quickshell = "Framework utilizzato per la progettazione della shell, usa QML come linguaggio"
-tech_usage.javascript = "Linguaggio utilizzato da QML per la scrittura di funzioni"
+tech_usage.quickshell = "Framework utilizzato per la progettazione della shell, usa QML come linguaggio."
+tech_usage.javascript = "Linguaggio utilizzato da QML per la scrittura di funzioni."
 +++
 
 Grullshell è una Desktop Shell per Linux sperimentale che prova a introdurre nuovi concetti nella gestione di file, progetti, veste grafica e produttività.  
