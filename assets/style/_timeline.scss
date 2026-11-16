@@ -2,6 +2,7 @@
 
 
 .timeline-row {
+  width: 100%;
   display: grid;
   grid-template-columns: 150px 1fr;
 
@@ -76,6 +77,17 @@
   background-color: $text-color;
   margin-top: 20px;
 }
+
+.timeline-side-line-fade {
+  width: 0.2em;
+  height: 100%;
+  border-radius: 0.1em 0.1em 0 0;
+  background-color: transparent;
+  background-image:
+    linear-gradient(to top, $text-color, transparent 100%);
+  margin-top: 20px;
+}
+
 
 .timeline-side-line-icon {
   color: $accent-color;

@@ -2,6 +2,7 @@
 @use "sass:color";
 
 #whoami-header {
+  position: relative;
   display: flex;
 
   width: 100%;
@@ -80,6 +81,10 @@
 
 .whoami-start {
   height: 100px;
+  position: absolute;
+  bottom: -100px;
+  left: 0;
+  right: 0;
   background: transparent;
   background-image:
     linear-gradient(to bottom, color.mix($bg-color, $bg-sec-color, 40%), transparent 100%);
