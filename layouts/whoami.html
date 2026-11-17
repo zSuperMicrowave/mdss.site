@@ -1,6 +1,6 @@
 {{ define "header" }}
   <div id="whoami-header">
-    <div id="whoami-header-left">
+    <!--<div>
       <div id="whoami-side-img-container">
         <img src="{{- (resources.Get "images/whoami-header-pfp-test.png").RelPermalink -}}" class ="whoami-side-image"></img>
       </div>
@@ -9,12 +9,27 @@
         <div><a href="https://github.com/zSuperMicrowave"><i class="nf nf-dev-github"></i></a></div>
         <div><a href="https://zsupermicrowave.itch.io/"><i class="nf nf-fa-itch_io"></i></a></div>
       </div>
+    </div>-->
+
+    <div id="whoami-picture-wrapper">
+      <div>
+        <div class="whoami-picture-shadow">
+          <img src="{{- (resources.Get "images/whoami-header-pfp-test-transparent.png").RelPermalink -}}" class ="whoami-picture-test">
+        </div>
+        <img src="{{- (resources.Get "images/whoami-header-pfp-test-solid.png").RelPermalink -}}" class ="whoami-picture-test">
+      </div>
     </div>
-    <div id="whoami-header-center wrapper-center-column">
+
+    <div id="whoami-center">
       {{- with .Resources.Get "header.md" -}}
         {{ .Content }}
       {{- end -}}
+      Link utili:
+      <button><i class="nf nf-dev-linkedin"></i> Linkedin</button>
+      <button><i class="nf nf-dev-github"></i> Github</button>
+      <button><i class="nf nf-fa-itch_io"></i> Itch.io</button>
     </div>
+
     <div id="whoami-header-right">
       <div id="whoami-links-container">
         <div><i class="nf nf-dev-linkedin"></i> <a href="https://www.linkedin.com/in/maxdss">linkedin.com/in/maxdss</a></div>
