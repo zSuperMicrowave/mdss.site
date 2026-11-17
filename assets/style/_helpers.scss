@@ -11,3 +11,7 @@ $column-size: calc(500px + 20vw);
 .wrapper-center-column {
   max-width: $column-size;
 }
+
+.center-text {
+  text-align: center;
+}

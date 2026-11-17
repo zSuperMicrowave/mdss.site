@@ -1,12 +1,18 @@
 {{ define "main" }}
-  <center>
-    <span style="font-size: 2.5em">Dove ho usato</span><h1 class="term-title" style="margin: 20px">#{{ .Title }}</h1><span style="font-size: 2.5em">?</span>
+  <div class="center-text">
+    <span>
+    <span style="font-size: 2.5em">Dove ho usato</span>
+    <h1 class="term-title ghosty inline-block" style="margin: 2rem 0.5rem">#{{ .Title }}</h1>
+    <span style="font-size: 2.5em">?</span>
     {{ .Content }}
-  </center>
+  </div>
   {{ range .Pages }}
     <article>
-      <div class=wrapper-center-column>
-        <h2 class="timeline-entry-title">{{ .Title }}<div class="separator"></div><div class="timeline-time">{{ .Params.experience_type }}</div></h2>
+      <div class="wrapper-center-column" style="width: 100%">
+        <div class="no-margins ghosty timeline-title-container">
+          <h2 class="no-margins">{{ .Title }}</h2>
+          <div class="timeline-time">{{ .Params.experience_type }}</div>
+        </div>
         <div style="margin: 0 20px">
           <p style="padding-left: 20px; text-indent: -20px;">
             <b>Riassunto:<br></b>
