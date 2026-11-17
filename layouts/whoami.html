@@ -21,13 +21,40 @@
     </div>
 
     <div id="whoami-center">
-      {{- with .Resources.Get "header.md" -}}
-        {{ .Content }}
-      {{- end -}}
-      Link utili:
-      <button><i class="nf nf-dev-linkedin"></i> Linkedin</button>
-      <button><i class="nf nf-dev-github"></i> Github</button>
-      <button><i class="nf nf-fa-itch_io"></i> Itch.io</button>
+      <div class="mobile center-text whoami-mob-txt-margin">
+        <h1 class="ghosty inline-block">Ehilà! 👋</h1>
+        
+        <div class="whoami-mob-txt-margin">
+          Mi presento, sono<br>
+          <span class="primary no-margin" style="font-size: 1.5rem">Massimiliano Dello Spirito Santo</span>.
+          <div style="margin: 2px">
+            <button><i class="nf nf-dev-linkedin"></i> Linkedin</button>
+            <button><i class="nf nf-dev-github"></i> Github</button>
+            <button><i class="nf nf-fa-itch_io"></i> Itch.io</button>
+          </div>
+        </div>
+
+        <p class="whoami-mob-txt-margin">
+          Diplomato in <span class="primary">Informatica e Telecomunicazioni</span>
+          al <i>Luigi dell'Erba di Castellana Grotte (BA)</i> con voto
+          <span class="primary">100/100</span>.
+        </p>
+
+        <p class="whoami-mob-txt-margin">
+          In cosa programmo?
+        </p>
+
+        <p style="margin: 1rem 0">
+          <a>Clicca qui</a> per avere una lista intera.
+        </p>
+
+      </div>
+
+      <div class="desktop tablet">
+        {{- with .Resources.Get "header.md" -}}
+          {{ .Content }}
+        {{- end -}}
+      </div>
     </div>
 
     <div id="whoami-header-right">

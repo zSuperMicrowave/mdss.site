@@ -1,8 +1,8 @@
 @use "sass:color";
 
-$bg-color: #111716;
-$bg-sec-color:  color.scale($bg-color, $lightness: 5%);
-$bg-ter-color:  color.scale($bg-color, $lightness: 10%);
+$bg-color: #151c1c;
+$bg-sec-color: #1c2624;
+$bg-ter-color: color.scale($bg-sec-color, $lightness: 5%);
 $text-color: #848f88;
 $primary-color: #d3d3d1;
 $accent-color: #20bd88;

@@ -1,14 +1,30 @@
-// Medium
-article.pad-rwd {
-  padding: 0 15vw 55px 15vw;
+$mobile-width: 600px;
+$tablet-width: 1200px;
+
+// Desktop
+.mobile { display: none; }
+.tablet { display: none; }
+.desktop { display: none;}
+
+
+@media screen and (min-width: ($tablet-width + 1px)) { // Tablet
+  .desktop { display: block; }
 }
-@media screen and (max-width: 600px) { // Small
-  article.pad-rwd {
-    padding: 0 5vw 55px 5vw;
+@media screen and (min-width: ($mobile-width + 1px)) and (max-width: $tablet-width) { // Tablet
+  .tablet { display: block; }
+}
+@media screen and (max-width: $mobile-width) { // Mobile
+  .mobile { display: block; }
+}
+
+
+@media screen and (max-width: 1200px) { // Tablet
+  body {
+    font-weight: 300;
   }
 }
-@media screen and (min-width: 1200px) { // Large
-  article.pad-rwd {
-    padding: 0 25vw 55px 25vw;
+@media screen and (max-width: 600px) { // Mobile
+  body {
+    font-weight: 300;
   }
 }
