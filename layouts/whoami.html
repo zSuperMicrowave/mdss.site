@@ -21,8 +21,7 @@
     </div>
 
     <div id="whoami-center">
-      <div class="mobile center-text whoami-mob-txt-margin">
-
+      <div class="mobile center-text" style="padding: 0.5rem">
         {{ partial "whoami/presentation" }}
 
         <p class="whoami-mob-txt-margin">
@@ -30,13 +29,12 @@
           al <i>Luigi dell'Erba di Castellana Grotte (BA)</i> con voto
           <span class="primary">100/100</span>.
         </p>
-
         <p style="margin: 0.5rem 0;">
           Le <span class="primary">tecnologie</span> che utilizzo:
         </p>
         {{ partial "whoami/tech-cloud" }}
-        <p style="margin: 1rem 0; opacity: 0.5; font-size: 0.8em;">
-          <a>Clicca qui</a> per avere una lista intera.
+        <p class="no-margin" style="margin-top: 1rem; opacity: 0.5; font-size: 0.8em;">
+          <a>Clicca qui</a> per avere una lista approfondita.
         </p>
 
       </div>
@@ -47,9 +45,17 @@
         </div>
 
         <p class="whoami-des-txt-margin">
-          Diplomato in <span class="primary">Informatica e Telecomunicazioni</span>
+          Ho {{ site.Params.myAge }} anni. Sviluppo nel tempo libero da quando frequentavo le scuole medie.<br>
+          Mi sono diplomato in <span class="primary">Informatica e Telecomunicazioni</span>
           al <i>Luigi dell'Erba di Castellana Grotte (BA)</i> con voto
           <span class="primary">100/100</span>.
+        </p>
+        <p class="whoami-des-txt-margin">
+          In gran parte auto-didatta, adoro creare e ho trovato nell'informatica un potenziale creativo unico.
+          Mi piace provare tecnologie diverse e soprattutto rompere gli schemi.<br>
+        </p>
+        <p class="whoami-des-txt-margin">
+          Il mio progetto più importante è <a>Grullshell</a>, al quale ancora oggimi dedico nel tempo libero.
         </p>
         {{/*  {{- with .Resources.Get "header.md" -}}
           {{ .Content }}
@@ -62,8 +68,8 @@
         Le tecnologie che utilizzo:
       </p>
       {{ partial "whoami/tech-cloud" }}
-      <p style="margin: 1rem 0">
-        <a>Clicca qui</a> per avere una lista intera.
+      <p class="no-margin" style="margin-top: 1rem; opacity: 0.5; font-size: 0.8em;">
+        <a>Clicca qui</a> per avere una lista approfondita.
       </p>
     </div>
     <div class="whoami-start"></div>

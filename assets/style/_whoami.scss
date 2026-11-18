@@ -32,6 +32,11 @@
 
 .whoami-des-txt-margin { margin: 1rem 0}
 
+.whoami-txt-margin { margin: 0.5rem 0 }
+@media screen and (max-width: $mobile-width) {
+  .whoami-txt-margin { margin: 3rem 0 3rem 0 }
+}
+
 #whoami-header {
   position: relative;
 

@@ -75,7 +75,7 @@ div.tag-cloud {
 
 
 html {
-  font-size: clamp(1.1rem, 1vw, 1.4rem);
+  font-size: calc(clamp(1rem, 1.5vw, 1.1rem) + clamp(0rem, calc(1vw - 1.4rem), 0.3rem));
   overflow-wrap: anywhere;
   scrollbar-color: $bg-ter-color $bg-color;
   scrollbar-width: thin;
@@ -120,7 +120,7 @@ article {
   display: flex;
   flex-flow: column;
   align-items: center;
-  padding: 0 5vw 55px 5vw;
+  padding: 0 1rem 55px 1rem;
 }
 
 footer {
