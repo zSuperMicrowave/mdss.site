@@ -5,10 +5,12 @@ $tablet-width: 1200px;
 .mobile { display: none !important; }
 .tablet { display: none !important; }
 .desktop { display: none !important; }
+.desktop-flex { display: none !important; }
 
 
 @media screen and (min-width: ($tablet-width + 1px)) { // Tablet
   .desktop { display: block !important; }
+  .desktop-flex { display: flex !important; }
 }
 @media screen and (min-width: ($mobile-width + 1px)) and (max-width: $tablet-width) { // Tablet
   .tablet { display: block !important; }
@@ -18,12 +20,13 @@ $tablet-width: 1200px;
 }
 
 
-@media screen and (max-width: 1200px) { // Tablet
+
+@media screen and (max-width: $tablet-width) { // Tablet
   body {
     font-weight: 300;
   }
 }
-@media screen and (max-width: 600px) { // Mobile
+@media screen and (max-width: $mobile-width) { // Mobile
   body {
     font-weight: 300;
   }

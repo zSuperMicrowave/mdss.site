@@ -15,7 +15,7 @@ button,
   font-size: 1rem;
 
   text-decoration: none;
-  padding: 0.2rem 0.4rem;
+  padding: 0.1rem 0.35rem;
   text-align: center;
   vertical-align: center;
   
@@ -41,6 +41,7 @@ button,
 }
 
 div.tag-cloud {
+  container-type: inline-size;
   display: flex;
   flex-wrap: wrap;
   gap: 0.2rem;
@@ -71,6 +72,15 @@ div.tag-cloud {
     justify-content: center;
     margin: 0 5vw;
   }
+}
+@container (width < 330px) {
+  div.tag-cloud { > a:nth-child(+1n+20){ display: none; }}
+}
+@container (width < 280px) {
+  div.tag-cloud { > a:nth-child(+1n+16){ display: none; }}
+}
+@container (width < 250px) {
+  div.tag-cloud { > a:nth-child(+1n+14){ display: none; }}
 }
 
 

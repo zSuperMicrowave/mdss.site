@@ -16,7 +16,9 @@
         <div class="whoami-picture-shadow">
           <img src="{{- (resources.Get "images/whoami-header-pfp-test-transparent.png").RelPermalink -}}" class ="whoami-picture-test">
         </div>
-        <img src="{{- (resources.Get "images/whoami-header-pfp-test-solid.png").RelPermalink -}}" class ="whoami-picture-test">
+        <div class="whoami-picture-solid">
+          <img src="{{- (resources.Get "images/whoami-header-pfp-test-solid.png").RelPermalink -}}" class ="whoami-picture-test">
+        </div>
       </div>
     </div>
 
@@ -54,16 +56,23 @@
           In gran parte auto-didatta, adoro creare e ho trovato nell'informatica un potenziale creativo unico.
           Mi piace provare tecnologie diverse e soprattutto rompere gli schemi.<br>
         </p>
-        <p class="whoami-des-txt-margin">
-          Il mio progetto più importante è <a>Grullshell</a>, al quale ancora oggimi dedico nel tempo libero.
-        </p>
+
+        <div class="tablet">
+          <p style="margin: 0.5rem 0;">
+          Le <span class="primary">tecnologie</span> che utilizzo:
+          </p>
+          {{ partial "whoami/tech-cloud" }}
+          <p class="no-margin" style="margin-top: 1rem; opacity: 0.5; font-size: 0.8em;">
+           <a>Clicca qui</a> per avere una lista approfondita.
+          </p>
+        </div>
         {{/*  {{- with .Resources.Get "header.md" -}}
           {{ .Content }}
         {{- end -}}  */}}
       </div>
     </div>
 
-    <div id="whoami-header-right" class="desktop">
+    <div id="whoami-header-right" class="desktop-flex">
       <p style="margin: 0.5rem 0;">
         Le tecnologie che utilizzo:
       </p>
@@ -72,6 +81,7 @@
         <a>Clicca qui</a> per avere una lista approfondita.
       </p>
     </div>
+    
     <div class="whoami-start"></div>
   </div>
 {{ end }}

@@ -16,15 +16,34 @@
     display: flex;
   }
 }
+@media screen and (max-width: 1360px){
+  #whoami-picture-wrapper {
+    display: none !important;
+  }
+  #whoami-header-right {
+    text-align: right;
+    > div { justify-content: end;}
+  }
+}
+
 
 .whoami-picture-shadow {
   position: relative;
   width: 130px;
-  flex-shrink: 1;
+  flex-shrink: 999;
   img {
     position:absolute;
     height: 100%;
     right: 0;
+  }
+}
+
+.whoami-picture-solid {
+  flex-shrink: 1;
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
   }
 }
 
@@ -51,6 +70,7 @@
 
   width: auto;
 
+  padding: 0 2rem;
   padding-top: 1.5rem;
 
   box-shadow: inset 0 0  96px 96px $bg-sec-color;
@@ -80,8 +100,9 @@
 
   display: flex;
   flex-direction: column;
-  align-items: start;
+  align-items: stretch;
   justify-content: center;
+  padding-bottom: 2rem
 }
 
 #whoami-links-container {
