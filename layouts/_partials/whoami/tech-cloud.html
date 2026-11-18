@@ -48,7 +48,7 @@
   {{ $spread := sub $max $min }}
 
 
-  {{ $minSize := 0.8 }}
+  {{ $minSize := 0.7 }}
   {{ $maxSize := 1.2 }}
   {{ $sizeRange := sub $maxSize $minSize}}
 
@@ -67,16 +67,15 @@
 
 
       {{- with site.GetPage (printf "/technologies/%s" (urlize $tag.name)) -}}
-        <button href="{{ .RelPermalink }}" style="opacity: min(calc({{$ratio}} + 0.1), 1.0);
+        <a class="button" href="{{ .RelPermalink }}" style="opacity: min(calc({{$ratio}} + 0.1), 1.0);
                                                   font-size: {{ $size }}rem;
                                                   border-radius: 100px;
-                                                  ">
-          {{ $tag.name }}
+                                                  ">{{ $tag.name }}
           <span style="font-size: 0.65em" class="accent">
             {{- if site.Params.showPagesCount -}}({{$tag.pages}}){{- end -}}
             {{- if site.Params.showTagScore -}}(score:{{$tag.score}}){{- end -}}
           </span>
-        </button>
+        </a>
         
       {{- end -}}
     {{ end }}
