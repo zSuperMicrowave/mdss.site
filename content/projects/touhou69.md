@@ -17,6 +17,8 @@ tech_weight.java = 2.5
 
 ## Una build per un progetto scolastico è disponibile al seguente link: {{<incomplete>}}se vedi questo testo ho dimenticato di mettere il link, scusa ): {{</incomplete>}}
 
+{{<wip>}}
+
 La build più recente risale al 2024, purtroppo però non è pubblica.
 
 Questa pagina è ancora in fase di scrittura.
