@@ -16,5 +16,13 @@ tech_usage.cpp = "Linguaggio usato da Qt Framework e utilizzato nella logica di 
 tech_usage.winapi = "API usate durante dei test di gestione utenti."
 tech_usage.sql = "Database utilizzato durante dei test di gestione utenti."
 tech_usage.opc-ua = "Protocollo usato per connettere l'HMI ai PLC."
+
+tech_weight.git = 0.2
+tech_weight.qml = 1.5
+tech_weight.qt-framework = 1.5
+tech_weight.cpp = 1.5
+tech_weight.winapi = 0.2
+tech_weight.sql = 0.5
+tech_weight.opc-ua = 0.5
 +++
 

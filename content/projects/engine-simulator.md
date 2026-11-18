@@ -11,6 +11,9 @@ experience_type = "Progetto personale"
 technologies = ["godot", "git"]
 tech_usage.godot = "Motore di gioco usato per lo sviluppo del progetto."
 tech_usage.git = "Sistema di versioning utilizzato."
+
+tech_weight.godot = 3.0
+tech_weight.git = 0.5
 +++
 
 

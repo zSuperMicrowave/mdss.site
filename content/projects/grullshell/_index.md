@@ -14,6 +14,12 @@ tech_usage.git = "Sistema di versioning utilizzato."
 tech_usage.qml = "Linguaggio usato da Quickshell per definire l'interfaccia grafica e vari componenti della shell."
 tech_usage.quickshell = "Framework utilizzato per la progettazione della shell, usa QML come linguaggio."
 tech_usage.javascript = "Linguaggio utilizzato da QML per la scrittura di funzioni."
+
+tech_weight.linux = 2.5
+tech_weight.git = 0.5
+tech_weight.qml = 2.5
+tech_weight.quickshell = 2.0
+tech_weight.javascript = 2.0
 +++
 
 Grullshell è una Desktop Shell per Linux sperimentale che prova a introdurre nuovi concetti nella gestione di file, progetti, veste grafica e produttività.  

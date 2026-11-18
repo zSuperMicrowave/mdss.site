@@ -12,4 +12,8 @@ technologies = ["cpp", "raylib", "git"]
 tech_usage.raylib = "Libreria grafica utilizzata per il rendering del motore in 2d."
 tech_usage.git = "Sistema di versioning utilizzato."
 tech_usage.cpp = "Linguaggio principale del progetto."
+
+tech_weight.raylib = 2.0
+tech_weight.git = 0.5
+tech_weight.cpp = 2.0
 +++

@@ -14,6 +14,12 @@ tech_usage.sass = "Utilizzato per migliorare l'esperienza di scrittura del CSS."
 tech_usage.css = "Fogli di stile, non ho molto altro da dire"
 tech_usage.markdown = "Utilizzato per semplificare la scrittura degli articoli e di alcune sezioni del sito."
 tech_usage.git = "Sistema di versioning utilizzato."
+
+tech_weight.hugo = 2.0
+tech_weight.sass = 0.5
+tech_weight.css = 0.8
+tech_weight.markdown = 0.8
+tech_weight.git = 1.0
 +++
 
 Esattamente questo sito qui.

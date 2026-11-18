@@ -8,3 +8,7 @@ title = 'microdev'
 
 [params]
   myAge = 21
+
+  maximumScore = 5.5
+  showTagScore = false
+  showPagesCount = false

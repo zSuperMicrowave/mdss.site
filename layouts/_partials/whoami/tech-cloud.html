@@ -2,6 +2,21 @@
 
   {{ $tags := slice }}
 
+  {{/*
+    Weighting standard to follow in pages:
+
+    La tecnologia...
+    
+    - 0.2: è stata MOLTO MARGINALE ****OPPURE**** sono POCO BRAVO
+    - 0.5: è stata MARGINALE, l'ho utilizzata abbastanza, sono bravINO
+    - 0.8: è stata MARGINALE, l'ho utilizzata abbastanza, sono BRAVO
+    - 1.0: NON è stata marginale, l'ho utilizzata abbastanza, sono bravINO
+    - 1.2: NON è stata marginale, l'ho utilizzata POCHINO, sono BRAVO
+    - 1.5: NON è stata marginale, l'ho utilizzata abbastanza, sono BRAVO
+    - 2.0: principale tecnologia, sono BRAVO
+    - 2.5: principale tecnologia, sono MOLTO BRAVO
+    - 3.0: UNICA tecnologia o tecnologia MOLTO PRINCIPALE, sono MOLTO BRAVO
+  */}}
 
   {{/* Score by weight */}}
   {{ range $tech, $pages := . }}
@@ -14,6 +29,13 @@
       {{ end }}
       {{ $score = add $score $w }}
     {{ end }}
+
+    {{/* Some score fine-tuning: */}}
+    {{ $score = add $score (mul $pages.Count 0.2)}}
+    {{ if site.Params.maximumScore }}
+      {{ $score = math.Min $score site.Params.maximumScore }}
+    {{ end }}
+
     {{ $tags = $tags | append (dict "name" $tech "score" $score "pages" $pages.Count)}}
   {{ end }}
 
@@ -38,19 +60,26 @@
       {{ if gt $spread 0 }}
         {{ $ratio = div (sub $tag.score $min | float) $spread }}
       {{ end }}
+      
+      {{ $ratio = mul $ratio (add (mul $ratio 0.5) 0.5)}} {{/* Fine tuning for aestethic */}}
+
       {{ $size := add (mul $ratio $sizeRange) $minSize }}
 
 
       {{- with site.GetPage (printf "/technologies/%s" (urlize $tag.name)) -}}
-        <button href="{{ .RelPermalink }}" style="opacity: min(calc( sqrt({{$ratio}}) + 0.4), 1.0);
+        <button href="{{ .RelPermalink }}" style="opacity: min(calc({{$ratio}} + 0.1), 1.0);
                                                   font-size: {{ $size }}rem;
                                                   border-radius: 100px;
                                                   ">
           {{ $tag.name }}
-          <span style="font-size: 0.65em" class="accent">({{$tag.pages}})</span>
+          <span style="font-size: 0.65em" class="accent">
+            {{- if site.Params.showPagesCount -}}({{$tag.pages}}){{- end -}}
+            {{- if site.Params.showTagScore -}}(score:{{$tag.score}}){{- end -}}
+          </span>
         </button>
         
       {{- end -}}
     {{ end }}
+    {{/*min(calc( sqrt({{$ratio}}) + 0.4), 1.0);*/}}
   </div>
 {{ end }}
