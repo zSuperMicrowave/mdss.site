@@ -1,0 +1,56 @@
+{{ with site.Taxonomies.technologies }}
+
+  {{ $tags := slice }}
+
+
+  {{/* Score by weight */}}
+  {{ range $tech, $pages := . }}
+    {{ $score := 0.0 }}
+    {{ range $pages }}
+      {{ $weights := .Page.Params.tech_weight | default dict }}
+      {{ $w := 1.0 }} {{/* Default value for no weight. Must be float or s**t may not work */}}
+      {{ if isset $weights (lower $tech) }}
+        {{ $w = index $weights (lower $tech) }}
+      {{ end }}
+      {{ $score = add $score $w }}
+    {{ end }}
+    {{ $tags = $tags | append (dict "name" $tech "score" $score "pages" $pages.Count)}}
+  {{ end }}
+
+
+  {{ $sorted := sort $tags "score" "desc" }}
+
+
+  {{ $max := (index $sorted 0).score }}
+  {{ $min := (index $sorted (sub (len $sorted) 1)).score }}
+  {{ $spread := sub $max $min }}
+
+
+  {{ $minSize := 0.8 }}
+  {{ $maxSize := 1.2 }}
+  {{ $sizeRange := sub $maxSize $minSize}}
+
+
+  <div class="tag-cloud">
+    {{ range $sorted }}
+      {{ $tag := .}}
+      {{ $ratio := 0}}
+      {{ if gt $spread 0 }}
+        {{ $ratio = div (sub $tag.score $min | float) $spread }}
+      {{ end }}
+      {{ $size := add (mul $ratio $sizeRange) $minSize }}
+
+
+      {{- with site.GetPage (printf "/technologies/%s" (urlize $tag.name)) -}}
+        <button href="{{ .RelPermalink }}" style="opacity: min(calc( sqrt({{$ratio}}) + 0.4), 1.0);
+                                                  font-size: {{ $size }}rem;
+                                                  border-radius: 100px;
+                                                  ">
+          {{ $tag.name }}
+          <span style="font-size: 0.65em" class="accent">({{$tag.pages}})</span>
+        </button>
+        
+      {{- end -}}
+    {{ end }}
+  </div>
+{{ end }}

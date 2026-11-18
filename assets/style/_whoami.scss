@@ -30,6 +30,8 @@
 
 .whoami-mob-txt-margin { margin: 2rem 0}
 
+.whoami-des-txt-margin { margin: 1rem 0}
+
 #whoami-header {
   position: relative;
 
@@ -84,28 +86,17 @@
   gap: 2.5px;
 }
 
-@media screen and (max-width: 1400px) {
-  #whoami-picture-wrapper {
-    display: none;
-  }
-  #whoami-header-right {
-    display: none;
-  }
-
-
-
-  #whoami-side-img-container {
-    display: none;
-  }
-  #whoami-links-container {
-    display: none;
-  }
+@media screen and (max-width: $tablet-width) {
   #whoami-center  {
-    max-width: calc($column-size + 20vw);
     flex-grow: 1;
+    margin: 0 2rem;
   }
-  #whoami-links-container-mobile{
-    display: flex;
+}
+
+@media screen and (max-width: $mobile-width) {
+  #whoami-center  {
+    flex-grow: 1;
+    margin: 0 0.5rem;
   }
 }
 

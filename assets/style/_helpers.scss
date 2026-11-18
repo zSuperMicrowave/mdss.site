@@ -15,3 +15,9 @@ $column-size: calc(500px + 18vw);
 .center-text {
   text-align: center;
 }
+
+.row{
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}

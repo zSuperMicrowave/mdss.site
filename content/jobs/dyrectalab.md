@@ -7,7 +7,7 @@ title = 'DyrectaLab S.R.L.'
 summary = "Formazione sullo sviluppo di un sito utilizzando Django nel backend, e Bootstrap nello sviluppo dello stile del front-end."
 
 # Must have for CV
-experience_type = "Progetto personale"
+experience_type = "Lavoro/Formazione"
 technologies = ["django", "python", "html", "bootstrap", "css", "javascript"]
 tech_usage.python = "Linguaggio del back-end."
 tech_usage.django = "Framework utilizzato nel back-end."

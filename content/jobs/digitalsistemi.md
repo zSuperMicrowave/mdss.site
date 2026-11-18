@@ -7,7 +7,7 @@ title = 'Digital Sistemi S.R.L.'
 summary = "Sviluppo di una nuova HMI in sostituzione a vecchie interfacce dell'azienda."
 
 # Must have for CV
-experience_type = "Esperienza lavorativa"
+experience_type = "Lavoro"
 technologies = ["qml", "qt-framework", "git", "cpp", "winapi", "sql", "opc-ua"]
 tech_usage.git = "Sistema di versioning utilizzato."
 tech_usage.qml = "Linguaggio usato dal framework Qt per definire la UI"

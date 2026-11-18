@@ -2,19 +2,19 @@ $mobile-width: 600px;
 $tablet-width: 1200px;
 
 // Desktop
-.mobile { display: none; }
-.tablet { display: none; }
-.desktop { display: none;}
+.mobile { display: none !important; }
+.tablet { display: none !important; }
+.desktop { display: none !important; }
 
 
 @media screen and (min-width: ($tablet-width + 1px)) { // Tablet
-  .desktop { display: block; }
+  .desktop { display: block !important; }
 }
 @media screen and (min-width: ($mobile-width + 1px)) and (max-width: $tablet-width) { // Tablet
-  .tablet { display: block; }
+  .tablet { display: block !important; }
 }
 @media screen and (max-width: $mobile-width) { // Mobile
-  .mobile { display: block; }
+  .mobile { display: block !important; }
 }
 
 
