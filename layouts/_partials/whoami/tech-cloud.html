@@ -67,10 +67,10 @@
 
 
       {{- with site.GetPage (printf "/technologies/%s" (urlize $tag.name)) -}}
-        <a class="button" href="{{ .RelPermalink }}" style="opacity: min(calc({{$ratio}} + 0.1), 1.0);
-                                                  font-size: {{ $size }}rem;
-                                                  border-radius: 100px;
-                                                  ">{{ $tag.name }}
+        <a class="button accent" href="{{ .RelPermalink }}" style="opacity: min(calc({{$ratio}} + 0.1), 1.0);
+                                                            font-size: {{ $size }}rem;
+                                                            border-radius: 100px;
+                                                            ">{{ $tag.name }}
           <span style="font-size: 0.65em" class="accent">
             {{- if site.Params.showPagesCount -}}({{$tag.pages}}){{- end -}}
             {{- if site.Params.showTagScore -}}(score:{{$tag.score}}){{- end -}}

@@ -6,3 +6,29 @@ $bg-ter-color: color.scale($bg-sec-color, $lightness: 5%);
 $text-color: #848f88;
 $primary-color: #d3d3d1;
 $accent-color: #20bd88;
+
+/* ACCENT COLOR OVERRIDES */
+
+// Basic
+.accent {
+  color: $accent-color;
+}
+
+// Button
+button.accent,
+.button.accent {
+  color: $accent-color;
+  border-color: $accent-color;
+  box-shadow: inset 0 0 0.6rem 0 color.scale($accent-color, $alpha: -50%);
+
+  &:hover {
+    border-color: color.scale($accent-color, $lightness: 10%);
+    color: color.scale($accent-color, $lightness: 10%);
+  }
+}
+
+/* PRIMARY COLOR OVERRIDES */
+
+.primary {
+  color: $primary-color;
+}

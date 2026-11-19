@@ -23,6 +23,7 @@
     {{ with resources.Get "style/main.scss" | toCSS $opts | minify }}
       <link rel="stylesheet" href="{{ .RelPermalink }}">
     {{ end }}
+    <link rel="stylesheet" href="https://www.nerdfonts.com/assets/css/webfont.css">
     <title>{{ .Page.Title }}</title>
   </head>
   <body>
