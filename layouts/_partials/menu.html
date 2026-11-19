@@ -1,6 +1,8 @@
+{{ $home := (site.GetPage "/whoami").RelPermalink }}
+
 <nav class="row ghosty" style="padding: 0.5rem; justify-content: space-between;">
   <div class="col" style="align-items: start; gap: 0.2rem;">
-    <a class="button accent" href="https://www.linkedin.com/in/maxdss/"><i class="nf nf-fa-home"></i> mdss.site</a>
+    <a class="button accent" href="{{ $home }}"><i class="nf nf-fa-home"></i> mdss.site</a>
     <a class="button accent" href="https://github.com/zSuperMicrowave"><i class="nf nf-dev-github"></i> projects</a>
     <a class="button accent" href="https://zsupermicrowave.itch.io/"><i class="nf nf-fa-itch_io"></i> tags</a>
   </div>
