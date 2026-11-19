@@ -15,7 +15,9 @@ experience_type = "Progetto personale"
 tech_weight.java = 2.5
 +++
 
-## Una build per un progetto scolastico è disponibile al seguente link: {{<incomplete>}}se vedi questo testo ho dimenticato di mettere il link, scusa ): {{</incomplete>}}
+{{<incomplete>}}Questa pagina è una bozza.{{</incomplete>}}
+
+#### Una build per un progetto scolastico è disponibile al seguente link: {{<incomplete>}}se vedi questo testo ho dimenticato di mettere il link, scusa ): {{</incomplete>}}
 
 {{<wip>}}
 
