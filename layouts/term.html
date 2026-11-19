@@ -8,7 +8,7 @@
   </div>
   {{ range .Pages }}
     <article>
-      <div class="wrapper-center-column" style="width: 100%">
+      <div class="wrapper-center-column" style="width: 100%;">
         <div class="no-margins ghosty timeline-title-container">
           <h2 class="no-margins">{{ .Title }}</h2>
           <div class="timeline-time">{{ .Params.experience_type }}</div>
@@ -20,11 +20,11 @@
           </p>
           {{ range $k, $v := .Params.tech_usage}}
             {{ $link := site.GetPage (printf "/technologies/%s" $k )}}
-            <div style="padding-left: 20px; text-indent: -20px; margin: 5px 0;" >> 
+            <div style="padding-left: 20px; text-indent: -20px; margin: 5px 0;" >
               {{ if eq $k (strings.ToLower $.Title) }}
-                <b><i><a href="{{ $link }}">#{{ $k }}</a>: {{ $v }}</i></b>
+                > <i><b><a class="tag-button" href="{{ $link }}">{{ $k }}</a></b> : <span style="font-weight: 500;">{{ $v }}</span></i>
               {{ else }}
-                <a href="{{ $link }}">#{{ $k }}</a>: {{ $v }}
+                - <a class="tag-button" href="{{ $link }}">{{ $k }}</a> : {{ $v }}
               {{ end }}
             </div>
           {{ end }}
