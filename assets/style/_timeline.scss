@@ -13,8 +13,6 @@
 }
 
 .timeline-main-container {
-  position: relative; // This fixes z-ordering so that whoami-start doesnt get on top of the container
-
   display: flex;
   flex-flow: column;
   text-decoration: none;

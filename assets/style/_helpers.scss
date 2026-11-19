@@ -21,3 +21,10 @@ $column-size: calc(500px + 18vw);
   gap: 1rem;
   align-items: center;
 }
+
+.col{
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: center;
+}

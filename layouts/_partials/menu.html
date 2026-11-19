@@ -1,42 +1,15 @@
-{{- $page := .page }}
-{{- $menuID := .menuID }}
-
-{{- with index site.Menus $menuID }}
-  <nav>
-    <ul>
-      {{- partial "inline/menu/walk.html" (dict "page" $page "menuEntries" .) }}
-    </ul>
-  </nav>
-{{- end }}
-
-{{- define "_partials/inline/menu/walk.html" }}
-  {{- $page := .page }}
-  {{- range .menuEntries }}
-    {{- $attrs := dict "href" .URL }}
-    {{- if $page.IsMenuCurrent .Menu . }}
-      {{- $attrs = merge $attrs (dict "class" "active" "aria-current" "page") }}
-    {{- else if $page.HasMenuCurrent .Menu .}}
-      {{- $attrs = merge $attrs (dict "class" "ancestor" "aria-current" "true") }}
-    {{- end }}
-    {{- $name := .Name }}
-    {{- with .Identifier }}
-      {{- with T . }}
-        {{- $name = . }}
-      {{- end }}
-    {{- end }}
-    <li>
-      <a
-        {{- range $k, $v := $attrs }}
-          {{- with $v }}
-            {{- printf " %s=%q" $k $v | safeHTMLAttr }}
-          {{- end }}
-        {{- end -}}
-      >{{ $name }}</a>
-      {{- with .Children }}
-        <ul>
-          {{- partial "inline/menu/walk.html" (dict "page" $page "menuEntries" .) }}
-        </ul>
-      {{- end }}
-    </li>
-  {{- end }}
-{{- end }}
+<nav class="row ghosty" style="padding: 0.5rem; justify-content: space-between;">
+  <div class="col" style="align-items: start; gap: 0.2rem;">
+    <a class="button accent" href="https://www.linkedin.com/in/maxdss/"><i class="nf nf-fa-home"></i> mdss.site</a>
+    <a class="button accent" href="https://github.com/zSuperMicrowave"><i class="nf nf-dev-github"></i> projects</a>
+    <a class="button accent" href="https://zsupermicrowave.itch.io/"><i class="nf nf-fa-itch_io"></i> tags</a>
+  </div>
+  <div class="col" style="gap: 0">
+    You're currently visiting:
+    <h1 class="no-margin">{{ .page.Title }}</h1></div>
+  <div class="col" style="align-items: end; gap: 0.2rem;">
+    <a class="button" href="https://www.linkedin.com/in/maxdss/"><i class="nf nf-dev-linkedin"></i> Linkedin</a>
+    <a class="button" href="https://github.com/zSuperMicrowave"><i class="nf nf-dev-github"></i> Github</a>
+    <a class="button" href="https://zsupermicrowave.itch.io/"><i class="nf nf-fa-itch_io"></i> Itch.io</a>
+  </div>
+</nav>

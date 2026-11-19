@@ -5,7 +5,7 @@ menus: 'main'
 draft: true
 ---
 
-{{<timeline-empty-row height="4rem">}}
+{{<timeline-empty-row height="8rem">}}
 
 {{<timeline-row title="Grullshell Desktop Environment" from="Mag 2026" to="In corso" icon="nf-cod-gear" image="grullshell-bg.png" page="projects/grullshell">}}
 Desktop Shell costruita con Quickshell, basata su Niri, attualmente in uso sul mio computer con distro Fedora.  
