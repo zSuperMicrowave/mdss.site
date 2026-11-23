@@ -48,4 +48,4 @@ Videogioco sparatutto in prima persona
 Videogioco sparatutto in prima persona
 {{</timeline-row>}}
 
-{{<timeline-empty-row-bottom height="6rem">}}
+{{<timeline-empty-row-bottom height="10rem">}}
