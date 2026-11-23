@@ -7,7 +7,7 @@
   display: grid;
   grid-template-columns: 150px 1fr;
 
-  &:has(.timeline-main-container:hover) .timeline-side-line-icon {
+  &:has(.timeline-main-container:hover) .timeline-side-line-container > svg {
     transform: scale(1.1);
   }
 }
@@ -59,6 +59,8 @@
 
   > svg {
     min-height: 3.5rem;
+    margin: 10px;
+    transition: transform 0.1s linear;
   }
 }
 
@@ -101,18 +103,12 @@
 }
 
 
-.timeline-side-line-icon {
-  color: $accent-color;
-  font-size: 85px;
-  margin: 10px;
-  transition: transform 0.1s linear;
-}
+
 @media screen and (max-width: $mobile-width) {
-  .timeline-side-line-icon {
-    color: $text-color;
-    font-size: 2rem;
-    margin: 10px;
-    transition: transform 0.1s linear;
+  .timeline-side-line-container {
+    > svg {
+      min-height: 1.8rem;
+    }
   }
   .timeline-side-line-fade { width: 0.1rem }
   .timeline-side-line-top-line { width: 0.1rem }
