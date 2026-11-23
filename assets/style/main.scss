@@ -158,7 +158,7 @@ header {
   background: $bg-color;
   animation: slow-leave linear both;
   animation-timeline: scroll(root block);
-  animation-range: 0 50%;
+  animation-range: 0 max(50%, 1050px);
   will-change: transform;
 
   &::after{
