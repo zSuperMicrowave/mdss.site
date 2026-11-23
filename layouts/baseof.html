@@ -14,8 +14,8 @@
 
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <link rel="preload" as="font" type="font/woff2" href="/fonts/Jost-VariableFont_wght.woff2">
-    <link rel="preload" as="font" type="font/woff2" href="/fonts/Montserrat-VariableFont_wght.woff2">
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/Jost-VariableFont_wght.woff2">
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/Montserrat-VariableFont_wght.woff2">
 
     {{ if isset .Params "redirect_page" }}
       {{- with site.GetPage .Params.redirect_page -}}
