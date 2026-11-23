@@ -1,0 +1,5 @@
+{{ with resources.Get (printf "/svgs/fa/%s.svg" .) }}
+  {{ .Content | safeHTML }}
+{{ else }}
+  {{ errorf "fa-icon: SVG not found: %s" $ }}
+{{ end }}

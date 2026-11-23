@@ -14,10 +14,18 @@
     <div id="whoami-picture-wrapper" class="desktop">
       <div>
         <div class="whoami-picture-shadow">
-          <img src="{{- (resources.Get "images/whoami-header-pfp-test-transparent.png").RelPermalink -}}" class ="whoami-picture-test">
+          {{ with resources.Get "images/whoami-header-pfp-test-transparent.png" }}
+            {{ with .Process "webp" }}
+              <img src="{{ .RelPermalink }}" class ="whoami-picture-test">
+            {{ end }}
+          {{ end}}
         </div>
         <div class="whoami-picture-solid">
-          <img src="{{- (resources.Get "images/whoami-header-pfp-test-solid.png").RelPermalink -}}" class ="whoami-picture-test">
+          {{ with resources.Get "images/whoami-header-pfp-test-solid.png" }}
+            {{ with .Process "webp" }}
+              <img src="{{ .RelPermalink }}" class ="whoami-picture-test">
+            {{ end }}
+          {{ end}}
         </div>
       </div>
     </div>
@@ -83,8 +91,6 @@
         </p>
       </div>
     </div>
-    
-    <div class="whoami-start"></div>
   </div>
 {{ end }}
 

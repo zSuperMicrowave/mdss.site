@@ -139,17 +139,6 @@
   background: $bg-color;
 }
 
-.whoami-start {
-  height: 100px;
-  position: absolute;
-  bottom: -100px;
-  left: 0;
-  right: 0;
-  background: transparent;
-  background-image:
-    linear-gradient(to bottom, $bg-sec-color, transparent 100%);
-}
-
 #whoami-side-img-container {
   height: 100%;
   width: 100%;

@@ -23,7 +23,6 @@
     {{ with resources.Get "style/main.scss" | toCSS $opts | minify }}
       <link rel="stylesheet" href="{{ .RelPermalink }}">
     {{ end }}
-    <link rel="stylesheet" href="https://www.nerdfonts.com/assets/css/webfont.css">
     <title>{{ .Page.Title }}</title>
   </head>
   <body>
@@ -38,16 +37,21 @@
       </main>
       <footer>
         <div>
-          Every part of this site was coded by a human. Not that I dislike LLMs, but what is it that we should be looking for in the era of AI if not for passionate humans?
+          <div>
+            Every part of this site was coded by a human. Not that I dislike LLMs, but what is it that we should be looking for in the era of AI if not for passionate humans?
+          </div>
+          <hr class="vr">
+          <div>
+            <span style="text-wrap: nowrap">Made by</span> <span style="text-wrap: nowrap">Massimiliano</span> Dello Spirito Santo
+          </div>
+          <hr class="vr">
+          <div>
+            <span style="text-wrap: nowrap">Technologies: </span> <a href="https://gohugo.io/">Hugo</a>, <a href="https://sass-lang.com/">Sass</a>.
+          </div>
         </div>
-        <hr class="vr">
-        <div>
-          <span style="text-wrap: nowrap">Made by</span> <span style="text-wrap: nowrap">Massimiliano</span> Dello Spirito Santo
-        </div>
-        <hr class="vr">
-        <div>
-          <span style="text-wrap: nowrap">Technologies: </span> <a href="https://gohugo.io/">Hugo</a>, <a href="https://sass-lang.com/">Sass</a>.
-        </div>
+        <span style="font-size: 0.8rem; opacity: 0.5;">
+          Le icone sono prese da <a href="https://fontawesome.com/">Font Awesome</a> con licenza CC BY 4.0.
+        </span>
       </footer>
     {{ else }}
       <div></div>

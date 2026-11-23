@@ -46,6 +46,19 @@ button,
     color: $primary-color;
     border-color: $primary-color;
   }
+
+  > svg {
+    width: auto;
+    height: 1em;
+    padding: 0;
+    margin: 0;
+  }
+}
+
+svg {
+  width: auto;
+  padding: 0;
+  margin: 0;
 }
 
 .tag-button {
@@ -136,7 +149,22 @@ header {
   background: $bg-color;
   animation: slow-leave linear both;
   animation-timeline: scroll(root block);
-  animation-range: 0 min(45%, 300vh);
+  animation-range: 0 45%;
+  will-change: transform;
+
+  &::after{
+    content: "";
+    height: 100px;
+    position: absolute;
+    bottom: -100px;
+    left: 0;
+    right: 0;
+    background: transparent;
+    background-image:
+      linear-gradient(to bottom, $bg-sec-color, transparent 100%);
+
+    pointer-events: none;
+  }
 }
 
 @keyframes slow-leave {
@@ -147,17 +175,19 @@ header {
 
 footer {
   position: fixed;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
   bottom: 0;
   left: 0;
   right: 0;
+  
+  > div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
 
   padding: 0 1rem 0.5rem 1rem;
   
-  background: color.scale($bg-color, $lightness: 5%);
-  box-shadow: 0 0 40px 40px color.scale($bg-color, $lightness: 5%); // TODO: Change this with a linear-gradient on top like the header
+  background: $bg-sec-color;
  
   font-size: 0.8em;
   color: rgba(255, 255, 255, 0.5);
@@ -173,11 +203,23 @@ footer {
   animation: slow-enter linear both;
   animation-timeline: scroll(root block);
   animation-range: calc(100% - 50vh) 100%;
+  will-change: transform;
+
+  &::before {
+    content: "";
+    position: absolute;
+    height: 50px;
+    bottom: 100%;
+    left: 0;
+    right: 0;
+    background: linear-gradient(to top, $bg-sec-color, transparent 100%);
+    pointer-events: none;
+  }
 }
 
 @keyframes slow-enter {
   to {
-    transform:translateY(-10%);
+    transform:translateY(0%);
   }
 }
 
