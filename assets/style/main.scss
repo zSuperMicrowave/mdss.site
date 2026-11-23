@@ -49,9 +49,9 @@ button,
 
   > svg {
     width: auto;
-    height: 1em;
+    height: 1rem;
     padding: 0;
-    margin: 0;
+    margin: 3px 0 -2px 0; // ??????????? IDK why I have to do this ¯\_(ツ)_/¯
   }
 }
 
