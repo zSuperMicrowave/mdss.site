@@ -1,6 +1,6 @@
 <div class="timeline-row wrapper-center-column" style="height: {{ .Get "height" }}">
   <div class="timeline-side-line-container">
-    <div class="timeline-side-line-fade"></div>
+    <div class="timeline-side-line-fade-btm"></div>
   </div>
 
   <div></div>

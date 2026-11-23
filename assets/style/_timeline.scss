@@ -91,7 +91,7 @@
   margin-top: 20px;
 }
 
-.timeline-side-line-fade {
+.timeline-side-line-fade-top {
   width: 0.2rem;
   height: 100%;
   border-radius: 0.1rem 0.1rem 0 0;
@@ -99,6 +99,16 @@
   background-image:
     linear-gradient(to top, $text-color, transparent 100%);
   margin-top: 20px;
+}
+
+.timeline-side-line-fade-btm {
+  width: 0.2rem;
+  height: 100%;
+  border-radius: 0 0 0.1rem 0.1rem;
+  background-color: transparent;
+  background-image:
+    linear-gradient(to bottom, $text-color, transparent 100%);
+  margin-bottom: 20px;
 }
 
 

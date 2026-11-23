@@ -5,7 +5,7 @@ menus: 'main'
 draft: false
 ---
 
-{{<timeline-empty-row height="8rem">}}
+{{<timeline-empty-row-top height="8rem">}}
 
 {{<timeline-row title="Grullshell Desktop Environment" from="Mag 2026" to="In corso" icon="solid/folder-open" image="grullshell-bg.png" page="projects/grullshell">}}
 Desktop Shell costruita con Quickshell, basata su Niri, attualmente in uso sul mio computer con distro Fedora.  
@@ -20,16 +20,24 @@ La fisica del veicolo è stata implementata da zero utilizzando la fisica dei co
 Percorso di PCTO presso Digital Sistemi S.R.L. a Conversano (BA)
 {{</timeline-row>}}
 
-{{<timeline-row title="Engine Sound Simulator" from="Nov 2023" to="Jul 2024" icon="solid/folder-open" image="enginesim-bg.png">}}
+{{<timeline-row title="Engine Sound Simulator" from="Nov 2023" to="Lug 2024" icon="solid/folder-open" image="enginesim-bg.png">}}
 Simulatore dell'acustica di motori a 4 tempi a combustione interna
-{{</timeline-row>}}
-
-{{<timeline-row title="Dyrecta Lab S.R.L." from="Giu 2023" to="Giu 2023" icon="solid/briefcase" image="dyrectalab-bg.png" page="jobs/dyrectalab">}}
-Percorso di PCTO presso Dyrecta Lab S.R.L. a Conversano (BA)
 {{</timeline-row>}}
 
 {{<timeline-row title="Intrattenimento generato da IA (GerryGPT)" from="Giu 2023" to="Lug 2024" icon="solid/folder-open" image="gerrygpt-bg.png">}}
 Live online 24h su 24 fatta di dialoghi generati da IA tra personaggi famosi virtuali che discutono su un palco.
+{{</timeline-row>}}
+
+{{<timeline-row title="I.I.S.S. Luigi Dell'Erba" from="Set 2019" to="Giu 2024" icon="solid/graduation-cap" image="scuola.png">}}
+Diploma in Informatica e Telecomunicazioni con voto 100/100.
+{{</timeline-row>}}
+
+{{<timeline-row title="Cambridge FCE for Schools B2" from="Giu 2024" to="Giu 2024" icon="solid/graduation-cap" image="scuola.png">}}
+Ottenimento certificato Cambridge FCE for Schools B2.
+{{</timeline-row>}}
+
+{{<timeline-row title="Dyrecta Lab S.R.L." from="Giu 2023" to="Giu 2023" icon="solid/briefcase" image="dyrectalab-bg.png" page="jobs/dyrectalab">}}
+Percorso di PCTO presso Dyrecta Lab S.R.L. a Conversano (BA)
 {{</timeline-row>}}
 
 {{<timeline-row title="Touhou69" from="A.S. 2022" to="2023" icon="solid/gamepad" image="missing-image-bg.png">}}
@@ -39,3 +47,5 @@ Videogioco sparatutto in prima persona
 {{<timeline-row title="Borsafrigo Simulator 2020" from="2020" to="Lug 2023" icon="solid/gamepad" image="borsafrigo-bg.png">}}
 Videogioco sparatutto in prima persona
 {{</timeline-row>}}
+
+{{<timeline-empty-row-bottom height="6rem">}}
