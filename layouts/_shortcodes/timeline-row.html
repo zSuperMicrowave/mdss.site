@@ -26,7 +26,7 @@
 
     <div class="zoom-image-frame">
       {{ with resources.Get (printf "images/%s" (.Get "image")) }}
-        {{ with .Resize "1280x webp" }}
+        {{ with .Resize "720x webp" }}
           <img class="zoom-image" src="{{ .RelPermalink }}" alt="background image for {{ $.Get "title" }}">
         {{ end }}
       {{ end}}

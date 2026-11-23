@@ -1,6 +1,6 @@
 +++
 date = '2026-11-06T16:53:13+01:00'
-draft = true
+draft = false
 title = 'Touhou69'
 tags = ['gamedev']
 

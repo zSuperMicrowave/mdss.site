@@ -15,14 +15,14 @@
       <div>
         <div class="whoami-picture-shadow">
           {{ with resources.Get "images/whoami-header-pfp-test-transparent.png" }}
-            {{ with .Process "webp" }}
+            {{ with .Resize "720x webp" }}
               <img src="{{ .RelPermalink }}" class ="whoami-picture-test">
             {{ end }}
           {{ end}}
         </div>
         <div class="whoami-picture-solid">
           {{ with resources.Get "images/whoami-header-pfp-test-solid.png" }}
-            {{ with .Process "webp" }}
+            {{ with .Resize "720x webp" }}
               <img src="{{ .RelPermalink }}" class ="whoami-picture-test">
             {{ end }}
           {{ end}}
@@ -43,9 +43,9 @@
           Le <span class="primary">tecnologie</span> che utilizzo:
         </p>
         {{ partial "whoami/tech-cloud" }}
-        <p class="no-margin" style="margin-top: 1rem; opacity: 0.5; font-size: 0.8em;">
+      {{/*    <p class="no-margin" style="margin-top: 1rem; opacity: 0.5; font-size: 0.8em;">
           <a>Clicca qui</a> per avere una lista approfondita.
-        </p>
+        </p>  */}}
 
       </div>
 
@@ -70,9 +70,9 @@
           Le <span class="primary">tecnologie</span> che utilizzo:
           </p>
           {{ partial "whoami/tech-cloud" }}
-          <p class="no-margin" style="margin-top: 1rem; opacity: 0.5; font-size: 0.8em;">
+         {{/*   <p class="no-margin" style="margin-top: 1rem; opacity: 0.5; font-size: 0.8em;">
            <a>Clicca qui</a> per avere una lista approfondita.
-          </p>
+          </p>  */}}
         </div>
         {{/*  {{- with .Resources.Get "header.md" -}}
           {{ .Content }}
@@ -86,9 +86,9 @@
           Le tecnologie che utilizzo:
         </p>
         {{ partial "whoami/tech-cloud" }}
-        <p class="no-margin" style="margin-top: 1rem; opacity: 0.5; font-size: 0.8em;">
+    {{/*      <p class="no-margin" style="margin-top: 1rem; opacity: 0.5; font-size: 0.8em;">
           <a>Clicca qui</a> per avere una lista approfondita.
-        </p>
+        </p>  */}}
       </div>
     </div>
   </div>

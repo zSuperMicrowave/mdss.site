@@ -1,17 +1,16 @@
 {{ $home := (site.GetPage "/whoami").RelPermalink }}
-
-<nav class="row" style="padding: 0.5rem; justify-content: space-between;">
-  <div class="col" style="align-items: start; gap: 0.2rem;">
-    <a class="button accent" href="{{ $home }}"><i class="nf nf-fa-home"></i> mdss.site</a>
-    <a class="button accent" href="https://github.com/zSuperMicrowave"><i class="nf nf-dev-github"></i> projects</a>
-    <a class="button accent" href="https://zsupermicrowave.itch.io/"><i class="nf nf-fa-itch_io"></i> tags</a>
-  </div>
-  <div class="col" style="gap: 0">
-    You're currently visiting:
-    <h1 class="no-margin">{{ .page.Title }}</h1></div>
-  <div class="col" style="align-items: end; gap: 0.2rem;">
-    <a class="button" href="https://www.linkedin.com/in/maxdss/">{{ partial "fa-icon.html" "brands/linkedin"}} Linkedin</a>
-    <a class="button" href="https://github.com/zSuperMicrowave">{{ partial "fa-icon.html" "brands/github"}} Github</a>
-    <a class="button" href="https://zsupermicrowave.itch.io/">{{ partial "fa-icon.html" "brands/itch-io"}} Itch.io</a>
+<nav class="col" style="align-items: stretch">
+  <div style="display: grid; grid-template-columns: minmax(0, 100%) minmax(0, 100%) minmax(0, 100%); padding: 0.5rem; justify-content: space-between;">
+    <div class="row" style="align-items: center; gap: 0.2rem;">
+      <a class="button accent" href="{{ $home }}"><i class="nf nf-fa-home"></i> mdss.site</a>
+      <a class="button accent" href="https://github.com/zSuperMicrowave"><i class="nf nf-dev-github"></i> projects</a>
+      <a class="button accent" href="https://zsupermicrowave.itch.io/"><i class="nf nf-fa-itch_io"></i> tags</a>
+    </div>
+    <span class="center-text" style="font-size: 1.4rem">Thank you for visiting: <a>https://mdss.site</a></span>
+    <div class="row" style="align-items: center; justify-content: end; gap: 0.2rem;">
+      <a class="button" href="https://www.linkedin.com/in/maxdss/">{{ partial "fa-icon.html" "brands/linkedin"}} Linkedin</a>
+      <a class="button" href="https://github.com/zSuperMicrowave">{{ partial "fa-icon.html" "brands/github"}} Github</a>
+      <a class="button" href="https://zsupermicrowave.itch.io/">{{ partial "fa-icon.html" "brands/itch-io"}} Itch.io</a>
+    </div>
   </div>
 </nav>

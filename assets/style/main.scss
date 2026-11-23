@@ -4,6 +4,15 @@
 @use "colors" as *;
 @use "rwd" as *;
 @use "helpers" as *;
+@font-face {
+  font-family: Jost;
+  src: url("../fonts/Jost-VariableFont_wght.woff2");
+}
+@font-face {
+  font-family: Montserrat;
+  src: url("../fonts/Montserrat-VariableFont_wght.woff2");
+}
+
 
 
 button,
@@ -129,7 +138,7 @@ body {
   grid-template-rows: auto 1fr;
   grid-template-columns: minmax(0,1fr);
 
-  font-family: "montserrat";
+  font-family: $montserrat;
 }
 
 
@@ -149,7 +158,7 @@ header {
   background: $bg-color;
   animation: slow-leave linear both;
   animation-timeline: scroll(root block);
-  animation-range: 0 45%;
+  animation-range: 0 50%;
   will-change: transform;
 
   &::after{
@@ -254,7 +263,7 @@ h1 {
 }
 h2, h1, h3{
   color: $primary-color;
-  font-family: "jost";
+  font-family: $jost;
   margin: 5px 0;
 }
 

@@ -1,6 +1,6 @@
 +++
 date = '2026-11-18T15:24:50+01:00'
-draft = true
+draft = false
 title = 'My Blog'
 
 # Must have

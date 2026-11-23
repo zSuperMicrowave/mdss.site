@@ -2,7 +2,7 @@
 title: 'WhoAmI'
 layout: whoami
 menus: 'main'
-draft: true
+draft: false
 ---
 
 {{<timeline-empty-row height="8rem">}}
