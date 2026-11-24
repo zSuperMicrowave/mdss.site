@@ -1,0 +1,12 @@
+{{ define "main" }}
+  <article>
+    <div class="wrapper-center-column center-text">
+      {{ with resources.Get "images/404.png" }}
+        {{ with .Resize "720x webp" }}
+          <img style="width:100%" src="{{ .RelPermalink }}" alt="Custom image for 404 not found. Me holding a computer.">
+        {{ end }}
+      {{ end }}
+      <a style="font-size:2rem" href="/">CLICCA QUI (non è un virus)</a>
+    </div>
+  </article>
+{{ end }}
