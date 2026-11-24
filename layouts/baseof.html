@@ -10,20 +10,23 @@
   <head>
     <meta charset="utf-8">
 
-    <title>{{ .Page.Title }}</title>
+    <title>mdss.site | {{ strings.ToLower .Page.Title }}</title>
+    <link rel="icon" href="/favicon.ico" sizes="32x32">
+    {{/*  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">  */}}
 
-    <meta name="description" content="A concise summary of what this page covers." />
+    <meta name="description" content="Personal Blog and Portfolio of Massimiliano Dello Spirito Santo, known online as zSuperMicrowave_." />
 
     <!-- Open Graph (Slack, Discord, WhatsApp, LinkedIn, etc.) -->
     <meta property="og:type" content="website" />
     <meta property="og:title" content="{{ .Page.Title }}" />
-    <meta property="og:description" content="A concise summary of what this page covers." />
+    <meta property="og:description" content="Personal Blog and Portfolio of Massimiliano Dello Spirito Santo, known online as zSuperMicrowave_." />
     <meta property="og:url" content="{{ .RelPermalink }}" />
     {{ with resources.Get "images/missing-image-bg.png" }}
       {{ with .Resize "720x webp" }}
         <meta property="og:image" content="{{ .RelPermalink }}" />
       {{ end }}
-    {{ end}}
+    {{ end}}  
 
   {{/*    <!-- Twitter / X -->
     <meta name="twitter:card" content="summary_large_image" />
