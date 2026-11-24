@@ -12,10 +12,12 @@ technologies = ["godot", "rest-api", "json", "git"]
 tech_usage.godot = "Motore di gioco usato per lo sviluppo del progetto."
 tech_usage.rest-api = "Usate per contattare il server di generazione dialoghi creato dal mio amico, con cui ho collaborato."
 tech_usage.git = "Sistema di versioning utilizzato."
+tech_usage.json = "Usato nello scambio di informazioni con il server di generazione dialoghi."
 
 tech_weight.godot = 2.5
 tech_weight.rest-api = 2.0
 tech_weight.git = 1.0
+tech_weight.json = 2.5
 +++
 
 Questa pagina è ancora in corso
