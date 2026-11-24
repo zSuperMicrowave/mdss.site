@@ -7,6 +7,10 @@ draft: false
 
 {{<timeline-empty-row-top height="3rem">}}
 
+{{<timeline-row title="Sito web mdss.site" from="Nov 2026" to="Nov 2026" icon="solid/folder-open" image="sito.png" page="projects/my-blog">}}
+Esattamente questo sito qui! 
+{{</timeline-row>}}
+
 {{<timeline-row title="Grullshell Desktop Environment" from="Mag 2026" to="In corso" icon="solid/folder-open" image="grullshell-bg.png" page="projects/grullshell">}}
 Desktop Shell costruita con Quickshell, basata su Niri, attualmente in uso sul mio computer con distro Fedora.  
 {{</timeline-row>}}

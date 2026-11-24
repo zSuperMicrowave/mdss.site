@@ -4,7 +4,7 @@ draft = false
 title = 'My Blog'
 
 # Must have
-summary = "Il mio sito web."
+summary = "Questo sito!"
 
 # Must have for CV
 experience_type = "Progetto personale"
