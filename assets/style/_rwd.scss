@@ -2,23 +2,29 @@ $mobile-width: 600px;
 $tablet-width: 1200px;
 
 // Desktop
-.mobile { display: none !important; }
 .tablet { display: none !important; }
+.tablet-flex { display: none !important; }
 .desktop { display: none !important; }
 .desktop-flex { display: none !important; }
-.mobile-inline { display: none !important; }
 
 
-@media screen and (min-width: ($tablet-width + 1px)) { // Tablet
-  .desktop { display: block !important; }
-  .desktop-flex { display: flex !important; }
+// Mobile (default, below $mobile-width)
+.mobile        { display: block  !important; }
+.mobile-flex   { display: flex   !important; }
+.mobile-inline { display: inline !important; }
+
+// Tablet
+@media screen and (min-width: $mobile-width) {
+  .mobile, .mobile-flex, .mobile-inline { display: none !important; }
+  .tablet      { display: block !important; }
+  .tablet-flex { display: flex  !important; }
 }
-@media screen and (min-width: ($mobile-width + 1px)) and (max-width: $tablet-width) { // Tablet
-  .tablet { display: block !important; }
-}
-@media screen and (max-width: $mobile-width) { // Mobile
-  .mobile { display: block !important; }
-  .mobile-inline { display: inline !important; }
+
+// Desktop
+@media screen and (min-width: $tablet-width) {
+  .tablet, .tablet-flex { display: none !important; }
+  .desktop      { display: block !important; }
+  .desktop-flex { display: flex  !important; }
 }
 
 
