@@ -19,10 +19,6 @@
 
   color: $text-color;
 
-  &:hover {
-    font-weight: normal;
-  }
-
   margin: 10px 0;
 
   padding: 0.4rem;
@@ -34,12 +30,15 @@
   border-color: $text-color;
 
   transition: transform 0.1s linear;
+  will-change: transform;
+
   &:hover {
     border-color: $accent-color;
     transform: scale(1.01);
     .zoom-image-frame img {
       transform: scale(1.1);
       transition: transform 0.25s ease-out;
+      will-change: transform;
     }
     .timeline-title-container > h2 {
       color: $accent-color;
@@ -61,6 +60,7 @@
     min-height: 3.5rem;
     margin: 10px;
     transition: transform 0.1s linear;
+    will-change: transform;
   }
 }
 

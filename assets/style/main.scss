@@ -43,6 +43,9 @@ button,
   transition:
     transform 0.25s ease-out,
     opacity 0.25s ease-out;
+
+  content-visibility: auto;
+  contain-intrinsic-size: initial;
   
   &:hover {
     z-index: 1;
@@ -60,7 +63,7 @@ button,
     width: auto;
     height: 1rem;
     padding: 0;
-    margin: 3px 0 -2px 0; // ??????????? IDK why I have to do this ¯\_(ツ)_/¯
+    margin: 3px 0 -2px 0; // ??????????? IDK why I have to do this, but otherwise svgs in buttons render too high ¯\_(ツ)_/¯
   }
 }
 
