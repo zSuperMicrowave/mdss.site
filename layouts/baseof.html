@@ -16,13 +16,15 @@
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">  */}}
 
     <meta name="description" content="Personal Blog and Portfolio of Massimiliano Dello Spirito Santo, known online as zSuperMicrowave_." />
+    <meta name="theme-color" content="#1c2624" />
 
     <!-- Open Graph (Slack, Discord, WhatsApp, LinkedIn, etc.) -->
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="{{ .Page.Title }}" />
-    <meta property="og:description" content="Personal Blog and Portfolio of Massimiliano Dello Spirito Santo, known online as zSuperMicrowave_." />
+    <meta property="og:site_name" content="mdss.site"/>
+    <meta property="og:title" content="{{ strings.ToLower .Page.Title }}"/>
+    <meta property="og:description" content="Personal Blog & Portfolio of Massimiliano Dello Spirito Santo. Here you can find all of my work." />
     <meta property="og:url" content="{{ .RelPermalink }}" />
-    {{ with resources.Get "images/missing-image-bg.png" }}
+    {{ with resources.Get "images/og-bg.png" }}
       {{ with .Resize "720x webp" }}
         <meta property="og:image" content="{{ .RelPermalink }}" />
       {{ end }}
