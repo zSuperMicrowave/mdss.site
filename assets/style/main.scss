@@ -73,7 +73,7 @@ button,
 
   transform: scale(1.0);
   transition: transform 0.1s linear;
-  
+
   > div {
     > h2 {
       text-decoration: underline;
@@ -218,6 +218,9 @@ header {
 
 footer {
   position: sticky;
+
+  pointer-events: none;
+  
   bottom: 0;
   left: 0;
   right: 0;
@@ -230,6 +233,8 @@ footer {
 
 #footer-content {
   position: relative;
+
+  pointer-events: all;
   inset: 0;
   > div {
     display: flex;
