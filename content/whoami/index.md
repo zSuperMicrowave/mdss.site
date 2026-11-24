@@ -5,7 +5,7 @@ menus: 'main'
 draft: false
 ---
 
-{{<timeline-empty-row-top height="8rem">}}
+{{<timeline-empty-row-top height="3rem">}}
 
 {{<timeline-row title="Grullshell Desktop Environment" from="Mag 2026" to="In corso" icon="solid/folder-open" image="grullshell-bg.png" page="projects/grullshell">}}
 Desktop Shell costruita con Quickshell, basata su Niri, attualmente in uso sul mio computer con distro Fedora.  
@@ -48,4 +48,4 @@ Videogioco sparatutto in prima persona
 Videogioco sparatutto in prima persona
 {{</timeline-row>}}
 
-{{<timeline-empty-row-bottom height="10rem">}}
+{{<timeline-empty-row-bottom height="2rem">}}
