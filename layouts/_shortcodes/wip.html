@@ -1,1 +1,5 @@
-<img style="width:100%" src="{{- (resources.Get "images/wip-page.png").RelPermalink -}}" alt="Image of me working on the website while tired.">
+{{ with resources.Get "images/wip-page.png" }}
+  {{ with .Resize "720x webp" }}
+    <img style="width:100%" src="{{ .RelPermalink }}" alt="Image of me working on the website while tired.">
+  {{ end }}
+{{ end}}
