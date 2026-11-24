@@ -1,6 +1,8 @@
 {{ define "main" }}
   <article>
-    <center><h1>{{ .Title }}</h1></center>
-    {{ .Content }}
+    <div class="center-text" style="margin-top: 4rem; margin-bottom: 2rem"><h1 class="ghosty">{{ .Title }}</h1></div>
+    <div class="wrapper-center-column">
+      {{ .Content }}
+    </div>
   </article>
 {{ end }}
