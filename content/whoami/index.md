@@ -32,7 +32,7 @@ Live online 24h su 24 fatta di dialoghi generati da IA tra personaggi famosi vir
 Diploma in Informatica e Telecomunicazioni con voto 100/100.
 {{</timeline-row>}}
 
-{{<timeline-row title="Cambridge FCE for Schools B2" from="Giu 2024" to="Giu 2024" icon="solid/graduation-cap" image="scuola.png">}}
+{{<timeline-row title="Cambridge FCE for Schools B2" from="Giu 2024" to="Giu 2024" icon="solid/graduation-cap" image="b2.png">}}
 Ottenimento certificato Cambridge FCE for Schools B2.
 {{</timeline-row>}}
 
@@ -40,7 +40,7 @@ Ottenimento certificato Cambridge FCE for Schools B2.
 Percorso di PCTO presso Dyrecta Lab S.R.L. a Conversano (BA)
 {{</timeline-row>}}
 
-{{<timeline-row title="Touhou69" from="A.S. 2022" to="2023" icon="solid/gamepad" image="missing-image-bg.png">}}
+{{<timeline-row title="Touhou69" from="A.S. 2022" to="2023" icon="solid/gamepad" image="touhou69.png">}}
 Videogioco sparatutto in prima persona
 {{</timeline-row>}}
 
