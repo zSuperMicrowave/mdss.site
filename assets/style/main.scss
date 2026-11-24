@@ -67,6 +67,29 @@ button,
   }
 }
 
+.zoom-link {
+  color: $text-color;
+  text-decoration: none;
+
+  transform: scale(1.0);
+  transition: transform 0.1s linear;
+  
+  > div {
+    > h2 {
+      text-decoration: underline;
+    }
+  }
+  &:hover {
+    transform: scale(1.01);
+    text-decoration-color: $accent-color;
+    > div {
+      > h2 {
+        color: $accent-color;
+      }
+    }
+  }
+}
+
 svg {
   width: auto;
   padding: 0;

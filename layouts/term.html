@@ -9,10 +9,12 @@
   {{ range .Pages }}
     <article>
       <div class="wrapper-center-column" style="width: 100%;">
-        <div class="no-margins ghosty timeline-title-container">
-          <h2 class="no-margins">{{ .Title }}</h2>
-          <div class="timeline-time">{{ .Params.experience_type }}</div>
-        </div>
+        <a class="zoom-link" href="{{ .RelPermalink }}" style="display: block;">
+          <div class="no-margins ghosty timeline-title-container">
+            <h2 class="no-margins">{{ .Title }}</h2>
+            <div class="timeline-time">{{ .Params.experience_type }}</div>
+          </div>
+        </a>
         <div style="margin: 0 20px">
           <p style="padding-left: 20px; text-indent: -20px;">
             <b>Riassunto:<br></b>
