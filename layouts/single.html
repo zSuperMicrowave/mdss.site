@@ -1,6 +1,15 @@
 {{ define "main" }}
   <article>
-    <div class="center-text" style="margin-top: 4rem; margin-bottom: 2rem"><h1 class="ghosty">{{ .Title }}</h1></div>
+    <div class="center-text col" style="margin-top: 4rem; margin-bottom: 2rem; gap: 5px;">
+      <h1 class="ghosty">{{ .Title }}</h1>
+      <div class="row" style="gap: 5px">
+        {{ range .Params.technologies }}
+          <a class="tag-button" href="/technologies/{{ . }}" style=" font-size: 1rem; border-radius: 100px;">
+            {{ . }}
+          </a>
+        {{ end }}
+      </div>
+    </div>
     <div class="wrapper-center-column">
       {{ .Content }}
     </div>
