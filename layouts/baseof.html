@@ -12,6 +12,25 @@
 
     <title>{{ .Page.Title }}</title>
 
+    <meta name="description" content="A concise summary of what this page covers." />
+
+    <!-- Open Graph (Slack, Discord, WhatsApp, LinkedIn, etc.) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="{{ .Page.Title }}" />
+    <meta property="og:description" content="A concise summary of what this page covers." />
+    <meta property="og:url" content="{{ .RelPermalink }}" />
+    {{ with resources.Get "images/missing-image-bg.png" }}
+      {{ with .Resize "720x webp" }}
+        <meta property="og:image" content="{{ .RelPermalink }}" />
+      {{ end }}
+    {{ end}}
+
+  {{/*    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Your Page Title" />
+    <meta name="twitter:description" content="A concise summary of what this page covers." />
+    <meta name="twitter:image" content="https://example.com/preview-1200x630.png" />  */}}
+    
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
     <link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/Jost-VariableFont_wght.woff2">
