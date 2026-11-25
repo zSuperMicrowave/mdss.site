@@ -21,11 +21,11 @@ La fisica del veicolo è stata implementata da zero utilizzando la fisica dei co
 {{</timeline-row>}}
 
 {{<timeline-row title="Digital Sistemi S.R.L." from="Set 2024" to="Ott 2024" icon="solid/briefcase" image="digitalsistemi-bg.png" page="jobs/digitalsistemi">}}
-Percorso di PCTO presso Digital Sistemi S.R.L. a Conversano (BA)
+Sviluppo di una nuova HMI in sostituzione a vecchie interfacce dell'azienda.
 {{</timeline-row>}}
 
 {{<timeline-row title="Engine Sound Simulator" from="Nov 2023" to="Lug 2024" icon="solid/folder-open" image="enginesim-bg.png" page="projects/engine-simulator">}}
-Simulatore dell'acustica di motori a 4 tempi a combustione interna
+Simulatore dell'acustica di un motore a combustione interna a pistoni a 4 tempi. Ispirato al lavoro di AngeTheGreat.
 {{</timeline-row>}}
 
 {{<timeline-row title="Intrattenimento generato da IA (GerryGPT)" from="Giu 2023" to="Lug 2024" icon="solid/folder-open" image="gerrygpt-bg.png" page="projects/gerrygpt">}}
@@ -45,11 +45,11 @@ Percorso di PCTO presso Dyrecta Lab S.R.L. a Conversano (BA)
 {{</timeline-row>}}
 
 {{<timeline-row title="Touhou69" from="A.S. 2022" to="2023" icon="solid/gamepad" image="touhou69.png" page="projects/touhou69">}}
-Videogioco sparatutto in prima persona
+Gioco 2D costruito da zero in Java senza usare game engine. Parodia del famoso Bullethell 'Touhou'
 {{</timeline-row>}}
 
 {{<timeline-row title="Borsafrigo Simulator 2020" from="2020" to="Lug 2023" icon="solid/gamepad" image="borsafrigo-bg.png" page="projects/borsafrigo">}}
-Videogioco sparatutto in prima persona
+Un gioco FPS a ondate con protagonista una borsafrigo robotica.
 {{</timeline-row>}}
 
 {{<timeline-empty-row-bottom height="2rem">}}

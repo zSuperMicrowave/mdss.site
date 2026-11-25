@@ -4,7 +4,7 @@ draft = false
 title = 'Engine Simulator'
 
 # Must have
-summary = "Simulatore dell'acustica di un motore a combustione interna a pistoni a 4 tempi. Fortemente ispirato dal lavoro di AngeTheGreat."
+summary = "Simulatore dell'acustica di un motore a combustione interna a pistoni a 4 tempi. Ispirato al lavoro di AngeTheGreat."
 
 # Must have for CV
 experience_type = "Progetto personale"
