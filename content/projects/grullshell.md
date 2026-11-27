@@ -22,6 +22,8 @@ tech_weight.quickshell = 2.0
 tech_weight.javascript = 2.0
 +++
 
+{{<draft>}}
+
 ## Il progetto
 
 Grullshell è una Desktop Shell sperimentale per Linux che prova a introdurre nuovi concetti nella gestione di file, progetti, veste grafica e produttività.  

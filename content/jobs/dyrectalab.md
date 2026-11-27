@@ -24,3 +24,12 @@ tech_weight.css = 0.8
 tech_weight.javascript = 0.8
 tech_weight.bootstrap = 0.5
 +++
+
+## Cosa ho fatto
+Ho svolto un percorso per le competenze trasversali e l'orientamento (PCTO) presso Dyrectalab S.R.L., a Conversano, della durata di una o due settimane. Il percorso era un corso pratico di sviluppo web con Django e Python per il backend, e Bootstrap, CSS, JavaScript e HTML per il frontend.
+
+{{<br>}}
+
+## Nuove tecnologie
+
+Ho conosciuto Django e il suo funzionamento, con modelli, viste e template. Anche Bootstrap era una tecnologia nuova per me, mentre HTML e CSS erano già familiari. Il collegamento tra frontend e backend è stato realizzato con JavaScript.

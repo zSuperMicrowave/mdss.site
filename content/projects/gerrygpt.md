@@ -20,5 +20,5 @@ tech_weight.git = 1.0
 tech_weight.json = 2.5
 +++
 
-Questa pagina è ancora in corso
-<wip>
+{{<draft>}}
+{{<wip>}}

@@ -17,18 +17,27 @@ tech_weight.godot = 3.0
 tech_weight.git = 0.5
 +++
 
-{{<incomplete>}}Questa pagina è una bozza.{{</incomplete>}}
+{{<draft>}}
 
-#### Il videogioco è pubblico e scaricabile per Linux e Windows al seguente link: https://zsupermicrowave.itch.io/veciotruck
-{{<wip>}}
+> #### Il videogioco è pubblico e scaricabile per Linux e Windows al seguente link: https://zsupermicrowave.itch.io/veciotruck
+
 ## Elevator pitch
-
-Veciotruck è un gioco di guida di camion sperimentale, in il veicolo vien controllato principalmente cliccando e trascinando col mouse i suoi vari componenti, come cambio o volante, piuttosto che premendo pulsanti da tastiera.
+Veciotruck è un gioco di guida di camion sperimentale, in il veicolo viene controllato principalmente cliccando e trascinando col mouse i suoi vari componenti, come cambio o volante, piuttosto che premendo pulsanti da tastiera.
 
 In verità il gioco usa complicate shortcut da tastiera per agevolare la UX ai giocatori più avanzati, ma è perfettamente giocabile con quattro pulsanti e un mouse.
 
 {{<br>}}
+## Dettagli tecnici
 
+{{<br>}}
+
+{{<incomplete>}} Questa sezione è ancora in scrittura. Per leggere dettagli tecnici su qualcosa che ho programmato consiglio di leggere l'articolo sullo sviluppo di questo sito, o quello sull'esperienza lavorativa presso Digital Sistemi S.R.L.{{</incomplete>}}
+{{<br>}}
+{{<br>}}
+
+{{<br>}}
+
+<!-- 
 ## Come può nascere un progetto
 
 Come si scoprirà più avanti nella lettura, il pitch del gioco è solo una piccolissima virgola della visione a lungo termine del progetto, che putroppo non ha mai visto luce perché a un certo punto il protagonista di questa storia ha pensato qualcosa tipo: *"Oh cavolo, sono anni che lavoro ai miei progetti e non guadagno un soldo, c'è qualcosa che non va!"*, pensiero che mi ha poi portato a varie avventure di cui non parlerò qui, perché questo articolo è parte della sezione portfolio del mio sito.  
@@ -54,4 +63,4 @@ Però, seppur non abbia mai avuto occasione di dimostrare il design, ha comunque
 
 ## 
 
-#### Il videogioco è pubblico e scaricabile per Linux e Windows al seguente link: https://zsupermicrowave.itch.io/veciotruck
+#### Il videogioco è pubblico e scaricabile per Linux e Windows al seguente link: https://zsupermicrowave.itch.io/veciotruck -->

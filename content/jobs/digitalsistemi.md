@@ -26,3 +26,19 @@ tech_weight.sql = 0.5
 tech_weight.opc-ua = 0.5
 +++
 
+{{<draft>}}
+
+## L'incarico
+Ho svolto la mia prima esperienza lavorativa presso Digital Sistemi S.R.L., con un contratto a tempo determinato di un mese.
+Il progetto era lo sviluppo di un'HMI per comunicare con i PLC utilizzati da un altro progetto aziendale e mi è stato affidato l'intero processo di sviluppo, dalla raccolta dei requisiti fino alla progettazione e implementazione in codice.
+
+{{<br>}}
+
+## Comunicazione e tecnica
+Ho discusso con diversi colleghi per comprendere a pieno le esigenze del progetto, le tecnologie già in uso in azienda e le soluzioni più adatte. Questa fase di esplorazione e conversazione è stata la base per proseguire poi con progettazione e  sviluppo, effettuati in autonomia. Ho sviluppato un prototipo in Qt/QML per l'interfaccia e C++ per la logica.
+
+In parallelo ho lavorato su un modulo di gestione utenti, realizzando prove di accesso e query su database SQL e un primo tentativo di recupero della lista utenti tramite WinAPI. Permessi e ruoli erano pianificati ma non ancora implementati.
+
+Inoltre era in test un altro modulo impegnato a comunicare con i PLC tramite OPC UA, test effettuato con successo ma poi fermatosi a causa di riforme del progetto, che hanno portato l'attenzione ad altri componenti.
+
+Durante il mese ho dovuto imparare da zero diversi sistemi industriali e strumenti nuovi per me. Verso la fine dell'esperienza è emerso un vincolo sull'uso di Qt, che ha reso necessario valutare alternative tecnologiche, operazione che ha poi impegnato l'ultimo periodo lavorativo.
