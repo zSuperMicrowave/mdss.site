@@ -28,12 +28,14 @@ draft: false
 {{</timeline-row>}}
 
 {{<timeline-row title="Engine Sound Simulator" from="Nov 2023" to="Lug 2024" icon="solid/folder-open" image="enginesim-bg.png" page="projects/engine-simulator">}}
+  **[Pagina in fase di scrittura...]**  
   Simulatore dell'acustica di un motore a combustione interna a pistoni a 4 tempi. Ispirato al lavoro di AngeTheGreat.
   Un lungo progetto di simulazione che riesce a funzionare nonostante le tecnologie limitanti.
   Un inno alla testardaggine ma anche una lezione personale a spendere una settimana in più in partenza per risparmiare mesi di lavoro.
 {{</timeline-row>}}
 
 {{<timeline-row title="Intrattenimento generato da IA (GerryGPT)" from="Giu 2023" to="Lug 2024" icon="solid/folder-open" image="gerrygpt-bg.png" page="projects/gerrygpt">}}
+  **[Pagina in fase di scrittura...]**  
   Live online 24h su 24 fatta di dialoghi generati da IA tra personaggi famosi virtuali che discutono su un palco.
   Progetto svolto in collaborazione con un amico.
 {{</timeline-row>}}
@@ -51,6 +53,7 @@ Percorso di PCTO presso Dyrecta Lab S.R.L. a Conversano (BA)
 {{</timeline-row>}}
 
 {{<timeline-row title="Touhou69" from="A.S. 2022" to="2023" icon="solid/gamepad" image="touhou69.png" page="projects/touhou69">}}
+  **[Bozza]**  
   Gioco 2D costruito da zero in Java senza usare game engine. Parodia del famoso Bullethell 'Touhou'
   Qui sotto solo per coerenza temporale, ma sicuramente uno dei progetti più folli e più atipici per i miei gusti informatici.
 {{</timeline-row>}}

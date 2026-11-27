@@ -1,7 +1,7 @@
 +++
 date = '2026-11-18T16:16:37+01:00'
 draft = false
-title = 'Luigidellerba'
+title = "I.I.S.S. Luigi dell'Erba"
 
 # Must have
 summary = "Diploma in Informatica e Telecomunicazioni a Luigi dell'Erba, Castellana Grotte (BA)."

@@ -15,6 +15,8 @@ experience_type = "Progetto personale"
 tech_weight.java = 2.5
 +++
 
+{{<draft>}}
+
 #### Una build per un progetto scolastico è disponibile al seguente link: [drive.google.com/drive/folders/1m-DF_iADliLoSXpLgQOPPDJwRLYVcBvZ](drive.google.com/drive/folders/1m-DF_iADliLoSXpLgQOPPDJwRLYVcBvZ)
 
 {{<wip>}}
