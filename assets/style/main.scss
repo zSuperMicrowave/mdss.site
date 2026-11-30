@@ -315,6 +315,17 @@ h2, h1, h3{
   margin: 5px 0;
 }
 
+pre,
+.highlight pre {
+  overflow-x: auto;      /* horizontal scrollbar when needed */
+  white-space: pre;      /* don't wrap lines */
+  max-width: 100%;
+}
+
+.highlight {
+  max-width: 100%;
+  overflow-x: auto;
+}
 
 
 .ghosty {
